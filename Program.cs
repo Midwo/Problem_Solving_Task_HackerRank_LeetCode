@@ -7023,6 +7023,16 @@ namespace ProblemSolving
 
             //Console.WriteLine(string.Join(',', leetCodeAll.Spellchecker(wordlist, queries)));
 
+            ////(969.) Pancake Sorting (MEDIUM)
+            int[] arr = [3, 2, 4, 1];
+            
+            LeetCode_969 classLeetCode = new LeetCode_969();
+            Console.WriteLine(string.Join(',', classLeetCode.PancakeSort(arr)));
+
+            //OR
+
+            Console.WriteLine(string.Join(',', leetCodeAll.PancakeSort(arr)));
+
             ////(970.) Powerful Integers (MEDIUM)
             //int x = 2;
             //int y = 1;
@@ -7894,44 +7904,43 @@ namespace ProblemSolving
             //LeetCode_1193 classLeetCode = new LeetCode_1193();
 
             ////(1195.) Fizz Buzz Multithreaded (MEDIUM)
-            int n = 15;
-            LeetCode_1195.FizzBuzz classLeetCode = new LeetCode_1195.FizzBuzz(n);
+            //int n = 15;
+            //LeetCode_1195.FizzBuzz classLeetCode = new LeetCode_1195.FizzBuzz(n);
 
-            Thread threadA = new Thread(() => classLeetCode.Fizz(() => Console.WriteLine("fizz")));
-            Thread threadB = new Thread(() => classLeetCode.Buzz(() => Console.WriteLine("buzz")));
-            Thread threadC = new Thread(() => classLeetCode.Fizzbuzz(() => Console.WriteLine("fizzbuzz")));
-            Thread threadD = new Thread(() => classLeetCode.Number(x => Console.WriteLine(x)));
+            //Thread threadA = new Thread(() => classLeetCode.Fizz(() => Console.WriteLine("fizz")));
+            //Thread threadB = new Thread(() => classLeetCode.Buzz(() => Console.WriteLine("buzz")));
+            //Thread threadC = new Thread(() => classLeetCode.Fizzbuzz(() => Console.WriteLine("fizzbuzz")));
+            //Thread threadD = new Thread(() => classLeetCode.Number(x => Console.WriteLine(x)));
 
-            threadA.Start();
-            threadB.Start();
-            threadC.Start();
-            threadD.Start();
+            //threadA.Start();
+            //threadB.Start();
+            //threadC.Start();
+            //threadD.Start();
 
-            threadA.Join();
-            threadB.Join();
-            threadC.Join();
-            threadD.Join();
+            //threadA.Join();
+            //threadB.Join();
+            //threadC.Join();
+            //threadD.Join();
 
-            //OR
+            ////OR
 
-            int x = 15;
+            //int x = 15;
 
-            var leetCodeClass = new FizzBuzzTask1195(x);
-            Thread thread1 = new Thread(() => leetCodeClass.Fizz(() => Console.WriteLine("fizz")));
-            Thread thread2 = new Thread(() => leetCodeClass.Buzz(() => Console.WriteLine("buzz")));
-            Thread thread3 = new Thread(() => leetCodeClass.Fizzbuzz(() => Console.WriteLine("fizzbuzz")));
-            Thread thread4 = new Thread(() => leetCodeClass.Number(x => Console.WriteLine(x)));
+            //var leetCodeClass = new FizzBuzzTask1195(x);
+            //Thread thread1 = new Thread(() => leetCodeClass.Fizz(() => Console.WriteLine("fizz")));
+            //Thread thread2 = new Thread(() => leetCodeClass.Buzz(() => Console.WriteLine("buzz")));
+            //Thread thread3 = new Thread(() => leetCodeClass.Fizzbuzz(() => Console.WriteLine("fizzbuzz")));
+            //Thread thread4 = new Thread(() => leetCodeClass.Number(x => Console.WriteLine(x)));
 
-            thread1.Start();
-            thread2.Start();
-            thread3.Start();
-            thread4.Start();
+            //thread1.Start();
+            //thread2.Start();
+            //thread3.Start();
+            //thread4.Start();
 
-            thread1.Join();
-            thread2.Join();
-            thread3.Join();
-            thread4.Join();
-
+            //thread1.Join();
+            //thread2.Join();
+            //thread3.Join();
+            //thread4.Join();
 
             ////(1200.) Minimum Absolute Difference (EASY)
             //int[] arr = [4, 2, 1, 3];
