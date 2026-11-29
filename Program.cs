@@ -7024,14 +7024,14 @@ namespace ProblemSolving
             //Console.WriteLine(string.Join(',', leetCodeAll.Spellchecker(wordlist, queries)));
 
             ////(969.) Pancake Sorting (MEDIUM)
-            int[] arr = [3, 2, 4, 1];
-            
-            LeetCode_969 classLeetCode = new LeetCode_969();
-            Console.WriteLine(string.Join(',', classLeetCode.PancakeSort(arr)));
+            //int[] arr = [3, 2, 4, 1];
 
-            //OR
+            //LeetCode_969 classLeetCode = new LeetCode_969();
+            //Console.WriteLine(string.Join(',', classLeetCode.PancakeSort(arr)));
 
-            Console.WriteLine(string.Join(',', leetCodeAll.PancakeSort(arr)));
+            ////OR
+
+            //Console.WriteLine(string.Join(',', leetCodeAll.PancakeSort(arr)));
 
             ////(970.) Powerful Integers (MEDIUM)
             //int x = 2;
@@ -11211,6 +11211,22 @@ namespace ProblemSolving
             ////OR
 
             //Console.WriteLine(string.Join(',', leetCodeAll.BuildArray(nums)));
+
+            ////(1992.) Find All Groups of Farmland (MEDIUM)
+            int[][] land = [[1, 0, 0], [0, 1, 1], [0, 1, 1]];
+
+            LeetCode_1992 classLeetCode = new LeetCode_1992();
+            foreach (var item in classLeetCode.FindFarmland(land))
+            {
+                Console.WriteLine(string.Join(',', item));
+            }
+
+            //OR
+
+            foreach (var item in leetCodeAll.FindFarmland(land))
+            {
+                Console.WriteLine(string.Join(',', item));
+            }
 
             ////(1925.) Count Square Sum Triples (EASY)
             //int n = 10;
