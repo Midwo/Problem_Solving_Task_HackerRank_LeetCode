@@ -29,6 +29,7 @@ using System.Xml;
 using System.Xml.Linq;
 using static ProblemSolving.LeetCode.LeetCode_1115;
 using static ProblemSolving.LeetCode.LeetCode_1286;
+using static ProblemSolving.LeetCode.LeetCode_1357;
 using static ProblemSolving.LeetCode.LeetCode_1396;
 using static ProblemSolving.LeetCode.LeetCode_1476;
 using static ProblemSolving.LeetCode.LeetCode_1656;
@@ -8819,6 +8820,27 @@ namespace ProblemSolving
 
             //Console.WriteLine(string.Join(',', leetCodeAll.SortByBits(arr)));
 
+            ////(1357.) Apply Discount Every n Orders (MEDIUM)
+            LeetCode_1357.Cashier classLeetCode = new LeetCode_1357.Cashier(3, 50, [1, 2, 3, 4, 5, 6, 7], [100, 200, 300, 400, 300, 200, 100]);
+            Console.WriteLine(classLeetCode.GetBill([1, 2], [1, 2]));                                                           
+            Console.WriteLine(classLeetCode.GetBill([3, 7], [10, 10]));                                                                
+            Console.WriteLine(classLeetCode.GetBill([1, 2, 3, 4, 5, 6, 7], [1, 1, 1, 1, 1, 1, 1]));                                                                            
+            Console.WriteLine(classLeetCode.GetBill([4], [10]));                         
+            Console.WriteLine(classLeetCode.GetBill([7, 3], [10, 10]));                   
+            Console.WriteLine(classLeetCode.GetBill([7, 5, 3, 1, 6, 4, 2], [10, 10, 10, 9, 9, 9, 7]));                                                                                                       
+            Console.WriteLine(classLeetCode.GetBill([2, 3, 5], [5, 3, 2]));
+
+            //OR
+
+            CashierTask1357 leetCodeAllClass = new CashierTask1357(3, 50, [1, 2, 3, 4, 5, 6, 7], [100, 200, 300, 400, 300, 200, 100]);
+            Console.WriteLine(leetCodeAllClass.GetBill([1, 2], [1, 2]));
+            Console.WriteLine(leetCodeAllClass.GetBill([3, 7], [10, 10]));
+            Console.WriteLine(leetCodeAllClass.GetBill([1, 2, 3, 4, 5, 6, 7], [1, 1, 1, 1, 1, 1, 1]));
+            Console.WriteLine(leetCodeAllClass.GetBill([4], [10]));
+            Console.WriteLine(leetCodeAllClass.GetBill([7, 3], [10, 10]));
+            Console.WriteLine(leetCodeAllClass.GetBill([7, 5, 3, 1, 6, 4, 2], [10, 10, 10, 9, 9, 9, 7]));
+            Console.WriteLine(leetCodeAllClass.GetBill([2, 3, 5], [5, 3, 2]));
+
             ////(1358.) Number of Substrings Containing All Three Characters (MEDIUM)
             //string s = "abcabc";
 
@@ -11213,20 +11235,20 @@ namespace ProblemSolving
             //Console.WriteLine(string.Join(',', leetCodeAll.BuildArray(nums)));
 
             ////(1992.) Find All Groups of Farmland (MEDIUM)
-            int[][] land = [[1, 0, 0], [0, 1, 1], [0, 1, 1]];
+            //int[][] land = [[1, 0, 0], [0, 1, 1], [0, 1, 1]];
 
-            LeetCode_1992 classLeetCode = new LeetCode_1992();
-            foreach (var item in classLeetCode.FindFarmland(land))
-            {
-                Console.WriteLine(string.Join(',', item));
-            }
+            //LeetCode_1992 classLeetCode = new LeetCode_1992();
+            //foreach (var item in classLeetCode.FindFarmland(land))
+            //{
+            //    Console.WriteLine(string.Join(',', item));
+            //}
 
-            //OR
+            ////OR
 
-            foreach (var item in leetCodeAll.FindFarmland(land))
-            {
-                Console.WriteLine(string.Join(',', item));
-            }
+            //foreach (var item in leetCodeAll.FindFarmland(land))
+            //{
+            //    Console.WriteLine(string.Join(',', item));
+            //}
 
             ////(1925.) Count Square Sum Triples (EASY)
             //int n = 10;
