@@ -8821,25 +8821,25 @@ namespace ProblemSolving
             //Console.WriteLine(string.Join(',', leetCodeAll.SortByBits(arr)));
 
             ////(1357.) Apply Discount Every n Orders (MEDIUM)
-            LeetCode_1357.Cashier classLeetCode = new LeetCode_1357.Cashier(3, 50, [1, 2, 3, 4, 5, 6, 7], [100, 200, 300, 400, 300, 200, 100]);
-            Console.WriteLine(classLeetCode.GetBill([1, 2], [1, 2]));                                                           
-            Console.WriteLine(classLeetCode.GetBill([3, 7], [10, 10]));                                                                
-            Console.WriteLine(classLeetCode.GetBill([1, 2, 3, 4, 5, 6, 7], [1, 1, 1, 1, 1, 1, 1]));                                                                            
-            Console.WriteLine(classLeetCode.GetBill([4], [10]));                         
-            Console.WriteLine(classLeetCode.GetBill([7, 3], [10, 10]));                   
-            Console.WriteLine(classLeetCode.GetBill([7, 5, 3, 1, 6, 4, 2], [10, 10, 10, 9, 9, 9, 7]));                                                                                                       
-            Console.WriteLine(classLeetCode.GetBill([2, 3, 5], [5, 3, 2]));
+            //LeetCode_1357.Cashier classLeetCode = new LeetCode_1357.Cashier(3, 50, [1, 2, 3, 4, 5, 6, 7], [100, 200, 300, 400, 300, 200, 100]);
+            //Console.WriteLine(classLeetCode.GetBill([1, 2], [1, 2]));                                                           
+            //Console.WriteLine(classLeetCode.GetBill([3, 7], [10, 10]));                                                                
+            //Console.WriteLine(classLeetCode.GetBill([1, 2, 3, 4, 5, 6, 7], [1, 1, 1, 1, 1, 1, 1]));                                                                            
+            //Console.WriteLine(classLeetCode.GetBill([4], [10]));                         
+            //Console.WriteLine(classLeetCode.GetBill([7, 3], [10, 10]));                   
+            //Console.WriteLine(classLeetCode.GetBill([7, 5, 3, 1, 6, 4, 2], [10, 10, 10, 9, 9, 9, 7]));                                                                                                       
+            //Console.WriteLine(classLeetCode.GetBill([2, 3, 5], [5, 3, 2]));
 
-            //OR
+            ////OR
 
-            CashierTask1357 leetCodeAllClass = new CashierTask1357(3, 50, [1, 2, 3, 4, 5, 6, 7], [100, 200, 300, 400, 300, 200, 100]);
-            Console.WriteLine(leetCodeAllClass.GetBill([1, 2], [1, 2]));
-            Console.WriteLine(leetCodeAllClass.GetBill([3, 7], [10, 10]));
-            Console.WriteLine(leetCodeAllClass.GetBill([1, 2, 3, 4, 5, 6, 7], [1, 1, 1, 1, 1, 1, 1]));
-            Console.WriteLine(leetCodeAllClass.GetBill([4], [10]));
-            Console.WriteLine(leetCodeAllClass.GetBill([7, 3], [10, 10]));
-            Console.WriteLine(leetCodeAllClass.GetBill([7, 5, 3, 1, 6, 4, 2], [10, 10, 10, 9, 9, 9, 7]));
-            Console.WriteLine(leetCodeAllClass.GetBill([2, 3, 5], [5, 3, 2]));
+            //CashierTask1357 leetCodeAllClass = new CashierTask1357(3, 50, [1, 2, 3, 4, 5, 6, 7], [100, 200, 300, 400, 300, 200, 100]);
+            //Console.WriteLine(leetCodeAllClass.GetBill([1, 2], [1, 2]));
+            //Console.WriteLine(leetCodeAllClass.GetBill([3, 7], [10, 10]));
+            //Console.WriteLine(leetCodeAllClass.GetBill([1, 2, 3, 4, 5, 6, 7], [1, 1, 1, 1, 1, 1, 1]));
+            //Console.WriteLine(leetCodeAllClass.GetBill([4], [10]));
+            //Console.WriteLine(leetCodeAllClass.GetBill([7, 3], [10, 10]));
+            //Console.WriteLine(leetCodeAllClass.GetBill([7, 5, 3, 1, 6, 4, 2], [10, 10, 10, 9, 9, 9, 7]));
+            //Console.WriteLine(leetCodeAllClass.GetBill([2, 3, 5], [5, 3, 2]));
 
             ////(1358.) Number of Substrings Containing All Three Characters (MEDIUM)
             //string s = "abcabc";
@@ -11197,6 +11197,16 @@ namespace ProblemSolving
             ////OR
             //LeetCode_1907 classLeetCode = new LeetCode_1907();
 
+            ////(1910.) Remove All Occurrences of a Substring (MEDIUM)
+            string s = "axxxxyyyyb", part = "xy";
+
+            LeetCode_1910 classLeetCode = new LeetCode_1910();
+            Console.WriteLine(classLeetCode.RemoveOccurrences(s, part));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.RemoveOccurrences(s, part));
+
             ////(1913.) Maximum Product Difference Between Two Pairs (EASY)
             //int[] nums = [4, 2, 5, 9, 7, 4, 8];
 
@@ -11233,22 +11243,6 @@ namespace ProblemSolving
             ////OR
 
             //Console.WriteLine(string.Join(',', leetCodeAll.BuildArray(nums)));
-
-            ////(1992.) Find All Groups of Farmland (MEDIUM)
-            //int[][] land = [[1, 0, 0], [0, 1, 1], [0, 1, 1]];
-
-            //LeetCode_1992 classLeetCode = new LeetCode_1992();
-            //foreach (var item in classLeetCode.FindFarmland(land))
-            //{
-            //    Console.WriteLine(string.Join(',', item));
-            //}
-
-            ////OR
-
-            //foreach (var item in leetCodeAll.FindFarmland(land))
-            //{
-            //    Console.WriteLine(string.Join(',', item));
-            //}
 
             ////(1925.) Count Square Sum Triples (EASY)
             //int n = 10;
@@ -11481,6 +11475,22 @@ namespace ProblemSolving
             ////OR
 
             //Console.WriteLine(leetCodeAll.FindMiddleIndex(nums));
+
+            ////(1992.) Find All Groups of Farmland (MEDIUM)
+            //int[][] land = [[1, 0, 0], [0, 1, 1], [0, 1, 1]];
+
+            //LeetCode_1992 classLeetCode = new LeetCode_1992();
+            //foreach (var item in classLeetCode.FindFarmland(land))
+            //{
+            //    Console.WriteLine(string.Join(',', item));
+            //}
+
+            ////OR
+
+            //foreach (var item in leetCodeAll.FindFarmland(land))
+            //{
+            //    Console.WriteLine(string.Join(',', item));
+            //}
 
             ////(1995.) Count Special Quadruplets (EASY)
             //int[] nums = [35, 15, 38, 1, 10, 26];
