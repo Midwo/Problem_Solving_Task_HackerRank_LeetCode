@@ -7964,6 +7964,17 @@ namespace ProblemSolving
             //    Console.WriteLine(string.Join(',', item));
             //}
 
+            ////(1202.) Smallest String With Swaps (MEDIUM)
+            string s = "dcab";
+            IList<IList<int>> pairs = [[0, 3], [1, 2]];
+
+            LeetCode_1202 classLeetCode = new LeetCode_1202();
+            Console.WriteLine(classLeetCode.SmallestStringWithSwaps(s, pairs));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.SmallestStringWithSwaps(s, pairs));
+
             ////(1204.) Last Person to Fit in the Bus (MEDIUM)
             //string SqlQuery =
             //    @"
@@ -11198,14 +11209,14 @@ namespace ProblemSolving
             //LeetCode_1907 classLeetCode = new LeetCode_1907();
 
             ////(1910.) Remove All Occurrences of a Substring (MEDIUM)
-            string s = "axxxxyyyyb", part = "xy";
+            //string s = "axxxxyyyyb", part = "xy";
 
-            LeetCode_1910 classLeetCode = new LeetCode_1910();
-            Console.WriteLine(classLeetCode.RemoveOccurrences(s, part));
+            //LeetCode_1910 classLeetCode = new LeetCode_1910();
+            //Console.WriteLine(classLeetCode.RemoveOccurrences(s, part));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.RemoveOccurrences(s, part));
+            //Console.WriteLine(leetCodeAll.RemoveOccurrences(s, part));
 
             ////(1913.) Maximum Product Difference Between Two Pairs (EASY)
             //int[] nums = [4, 2, 5, 9, 7, 4, 8];
