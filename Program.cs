@@ -7467,6 +7467,16 @@ namespace ProblemSolving
 
             //Console.WriteLine(leetCodeAll.GcdOfStrings(str1, str2));
 
+            ////(1072.) Flip Columns For Maximum Number of Equal Rows (MEDIUM)
+            int[][] matrix = [[0, 0, 0], [0, 0, 1], [1, 1, 0]];
+
+            LeetCode_1072 classLeetCode = new LeetCode_1072();
+            Console.WriteLine(classLeetCode.MaxEqualRowsAfterFlips(matrix));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.MaxEqualRowsAfterFlips(matrix));
+
             ////(1075.) Project Employees I (EASY)
             //string SqlQuery =
             //    @"
@@ -7965,15 +7975,15 @@ namespace ProblemSolving
             //}
 
             ////(1202.) Smallest String With Swaps (MEDIUM)
-            string s = "dcab";
-            IList<IList<int>> pairs = [[0, 3], [1, 2]];
+            //string s = "dcab";
+            //IList<IList<int>> pairs = [[0, 3], [1, 2]];
 
-            LeetCode_1202 classLeetCode = new LeetCode_1202();
-            Console.WriteLine(classLeetCode.SmallestStringWithSwaps(s, pairs));
+            //LeetCode_1202 classLeetCode = new LeetCode_1202();
+            //Console.WriteLine(classLeetCode.SmallestStringWithSwaps(s, pairs));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.SmallestStringWithSwaps(s, pairs));
+            //Console.WriteLine(leetCodeAll.SmallestStringWithSwaps(s, pairs));
 
             ////(1204.) Last Person to Fit in the Bus (MEDIUM)
             //string SqlQuery =
