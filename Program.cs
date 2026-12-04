@@ -7468,14 +7468,14 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.GcdOfStrings(str1, str2));
 
             ////(1072.) Flip Columns For Maximum Number of Equal Rows (MEDIUM)
-            int[][] matrix = [[0, 0, 0], [0, 0, 1], [1, 1, 0]];
+            //int[][] matrix = [[0, 0, 0], [0, 0, 1], [1, 1, 0]];
 
-            LeetCode_1072 classLeetCode = new LeetCode_1072();
-            Console.WriteLine(classLeetCode.MaxEqualRowsAfterFlips(matrix));
+            //LeetCode_1072 classLeetCode = new LeetCode_1072();
+            //Console.WriteLine(classLeetCode.MaxEqualRowsAfterFlips(matrix));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.MaxEqualRowsAfterFlips(matrix));
+            //Console.WriteLine(leetCodeAll.MaxEqualRowsAfterFlips(matrix));
 
             ////(1075.) Project Employees I (EASY)
             //string SqlQuery =
@@ -17605,7 +17605,15 @@ namespace ProblemSolving
 
             //Console.WriteLine(leetCodeAll.MinRange(a, b, c));
 
+            ////(4125.) Find the Mirror Exception (EASY)
+            int[] nums = [19, 18, 18, 18, 91];
 
+            LeetCode_4125 classLeetCode = new LeetCode_4125();
+            Console.WriteLine(classLeetCode.FindMirrorException(nums));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.FindMirrorException(nums));
 
 
 
