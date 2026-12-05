@@ -16342,6 +16342,16 @@ namespace ProblemSolving
 
             //Console.WriteLine(leetCodeAll.MinCuttingCost(n, m, k));
 
+            ////(3561.) Resulting String After Adjacent Removals (MEDIUM)
+            string s = "zadb";
+
+            LeetCode_3561 classLeetCode = new LeetCode_3561();
+            Console.WriteLine(classLeetCode.ResultingString(s));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.ResultingString(s));
+
             ////(3567.) Minimum Absolute Difference in Sliding Submatrix (MEDIUM)
             //int[][] grid = [[3,-1]];
             //int k = 1;
@@ -17606,14 +17616,14 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.MinRange(a, b, c));
 
             ////(4125.) Find the Mirror Exception (EASY)
-            int[] nums = [19, 18, 18, 18, 91];
+            //int[] nums = [19, 18, 18, 18, 91];
 
-            LeetCode_4125 classLeetCode = new LeetCode_4125();
-            Console.WriteLine(classLeetCode.FindMirrorException(nums));
+            //LeetCode_4125 classLeetCode = new LeetCode_4125();
+            //Console.WriteLine(classLeetCode.FindMirrorException(nums));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.FindMirrorException(nums));
+            //Console.WriteLine(leetCodeAll.FindMirrorException(nums));
 
 
 
