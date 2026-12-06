@@ -43,6 +43,7 @@ using static ProblemSolving.LeetCode.LeetCode_535;
 using static ProblemSolving.LeetCode.LeetCode_703;
 using static ProblemSolving.LeetCode.LeetCode_705;
 using static ProblemSolving.LeetCode.LeetCode_706;
+using static ProblemSolving.LeetCode.LeetCode_732;
 using static ProblemSolving.LeetCode.LeetCode_933;
 using static ProblemSolving.LeetCodeAll;
 using static System.Collections.Specialized.BitVector32;
@@ -6121,8 +6122,26 @@ namespace ProblemSolving
             //    Console.WriteLine(i);
             //}
 
-            ////(733.) Flood Fill (EASY)
+            ////(732.) My Calendar III (HARD)
+            LeetCode_732.MyCalendarThree classLeetCode = new LeetCode_732.MyCalendarThree();
+            Console.WriteLine(classLeetCode.Book(10, 20)); 
+            Console.WriteLine(classLeetCode.Book(50, 60));
+            Console.WriteLine(classLeetCode.Book(10, 40));
+            Console.WriteLine(classLeetCode.Book(5, 15));
+            Console.WriteLine(classLeetCode.Book(5, 10)); 
+            Console.WriteLine(classLeetCode.Book(25, 55));
 
+            //OR
+
+            MyCalendarThreeTask732 leetCodeClass = new MyCalendarThreeTask732();
+            Console.WriteLine(leetCodeClass.Book(10, 20));
+            Console.WriteLine(leetCodeClass.Book(50, 60));
+            Console.WriteLine(leetCodeClass.Book(10, 40));
+            Console.WriteLine(leetCodeClass.Book(5, 15));
+            Console.WriteLine(leetCodeClass.Book(5, 10));
+            Console.WriteLine(leetCodeClass.Book(25, 55));
+
+            ////(733.) Flood Fill (EASY)
             //int[][] image = [[1, 1, 1], [1, 1, 0], [1, 0, 1]];
             //int sr = 1;
             //int sc = 1;
@@ -16343,14 +16362,14 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.MinCuttingCost(n, m, k));
 
             ////(3561.) Resulting String After Adjacent Removals (MEDIUM)
-            string s = "zadb";
+            //string s = "zadb";
 
-            LeetCode_3561 classLeetCode = new LeetCode_3561();
-            Console.WriteLine(classLeetCode.ResultingString(s));
+            //LeetCode_3561 classLeetCode = new LeetCode_3561();
+            //Console.WriteLine(classLeetCode.ResultingString(s));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.ResultingString(s));
+            //Console.WriteLine(leetCodeAll.ResultingString(s));
 
             ////(3567.) Minimum Absolute Difference in Sliding Submatrix (MEDIUM)
             //int[][] grid = [[3,-1]];
