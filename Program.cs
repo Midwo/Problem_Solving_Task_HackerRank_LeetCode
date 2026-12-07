@@ -6123,23 +6123,23 @@ namespace ProblemSolving
             //}
 
             ////(732.) My Calendar III (HARD)
-            LeetCode_732.MyCalendarThree classLeetCode = new LeetCode_732.MyCalendarThree();
-            Console.WriteLine(classLeetCode.Book(10, 20)); 
-            Console.WriteLine(classLeetCode.Book(50, 60));
-            Console.WriteLine(classLeetCode.Book(10, 40));
-            Console.WriteLine(classLeetCode.Book(5, 15));
-            Console.WriteLine(classLeetCode.Book(5, 10)); 
-            Console.WriteLine(classLeetCode.Book(25, 55));
+            //LeetCode_732.MyCalendarThree classLeetCode = new LeetCode_732.MyCalendarThree();
+            //Console.WriteLine(classLeetCode.Book(10, 20)); 
+            //Console.WriteLine(classLeetCode.Book(50, 60));
+            //Console.WriteLine(classLeetCode.Book(10, 40));
+            //Console.WriteLine(classLeetCode.Book(5, 15));
+            //Console.WriteLine(classLeetCode.Book(5, 10)); 
+            //Console.WriteLine(classLeetCode.Book(25, 55));
 
-            //OR
+            ////OR
 
-            MyCalendarThreeTask732 leetCodeClass = new MyCalendarThreeTask732();
-            Console.WriteLine(leetCodeClass.Book(10, 20));
-            Console.WriteLine(leetCodeClass.Book(50, 60));
-            Console.WriteLine(leetCodeClass.Book(10, 40));
-            Console.WriteLine(leetCodeClass.Book(5, 15));
-            Console.WriteLine(leetCodeClass.Book(5, 10));
-            Console.WriteLine(leetCodeClass.Book(25, 55));
+            //MyCalendarThreeTask732 leetCodeClass = new MyCalendarThreeTask732();
+            //Console.WriteLine(leetCodeClass.Book(10, 20));
+            //Console.WriteLine(leetCodeClass.Book(50, 60));
+            //Console.WriteLine(leetCodeClass.Book(10, 40));
+            //Console.WriteLine(leetCodeClass.Book(5, 15));
+            //Console.WriteLine(leetCodeClass.Book(5, 10));
+            //Console.WriteLine(leetCodeClass.Book(25, 55));
 
             ////(733.) Flood Fill (EASY)
             //int[][] image = [[1, 1, 1], [1, 1, 0], [1, 0, 1]];
@@ -11856,6 +11856,16 @@ namespace ProblemSolving
             ////OR
 
             //Console.WriteLine(leetCodeAll.CountWords(words1, words2));
+
+            ////(2086.) Minimum Number of Food Buckets to Feed the Hamsters (MEDIUM)
+            string hamsters = ".HH.HH.HH.HH..H";
+
+            LeetCode_2086 classLeetCode = new LeetCode_2086();
+            Console.WriteLine(classLeetCode.MinimumBuckets(hamsters));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.MinimumBuckets(hamsters));
 
             ////(2089.) Find Target Indices After Sorting Array (EASY)
             //int[] nums = [1, 2, 5, 2, 3];
