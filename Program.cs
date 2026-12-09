@@ -6785,32 +6785,32 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.SurfaceArea(grid));
 
             ////(895.) Maximum Frequency Stack (HARD)
-            LeetCode_895.FreqStack classLeetCode = new LeetCode_895.FreqStack();
-            classLeetCode = new FreqStack();
-            classLeetCode.Push(5); // The stack is [5]
-            classLeetCode.Push(7); // The stack is [5,7]
-            classLeetCode.Push(5); // The stack is [5,7,5]
-            classLeetCode.Push(7); // The stack is [5,7,5,7]
-            classLeetCode.Push(4); // The stack is [5,7,5,7,4]
-            classLeetCode.Push(5); // The stack is [5,7,5,7,4,5]
-            Console.WriteLine(classLeetCode.Pop());   // return 5, as 5 is the most frequent. The stack becomes [5,7,5,7,4].
-            Console.WriteLine(classLeetCode.Pop());   // return 7, as 5 and 7 is the most frequent, but 7 is closest to the top. The stack becomes [5,7,5,4].
-            Console.WriteLine(classLeetCode.Pop());   // return 5, as 5 is the most frequent. The stack becomes [5,7,4].
-            Console.WriteLine(classLeetCode.Pop());   // return 4, as 4, 5 and 7 is the most frequent, but 4 is closest to the top. The stack becomes [5,7].
+            //LeetCode_895.FreqStack classLeetCode = new LeetCode_895.FreqStack();
+            //classLeetCode = new FreqStack();
+            //classLeetCode.Push(5); // The stack is [5]
+            //classLeetCode.Push(7); // The stack is [5,7]
+            //classLeetCode.Push(5); // The stack is [5,7,5]
+            //classLeetCode.Push(7); // The stack is [5,7,5,7]
+            //classLeetCode.Push(4); // The stack is [5,7,5,7,4]
+            //classLeetCode.Push(5); // The stack is [5,7,5,7,4,5]
+            //Console.WriteLine(classLeetCode.Pop());   // return 5, as 5 is the most frequent. The stack becomes [5,7,5,7,4].
+            //Console.WriteLine(classLeetCode.Pop());   // return 7, as 5 and 7 is the most frequent, but 7 is closest to the top. The stack becomes [5,7,5,4].
+            //Console.WriteLine(classLeetCode.Pop());   // return 5, as 5 is the most frequent. The stack becomes [5,7,4].
+            //Console.WriteLine(classLeetCode.Pop());   // return 4, as 4, 5 and 7 is the most frequent, but 4 is closest to the top. The stack becomes [5,7].
 
-            //OR
+            ////OR
 
-            FreqStackTask895 leetCodeClass = new FreqStackTask895();
-            leetCodeClass.Push(5); // The stack is [5]
-            leetCodeClass.Push(7); // The stack is [5,7]
-            leetCodeClass.Push(5); // The stack is [5,7,5]
-            leetCodeClass.Push(7); // The stack is [5,7,5,7]
-            leetCodeClass.Push(4); // The stack is [5,7,5,7,4]
-            leetCodeClass.Push(5); // The stack is [5,7,5,7,4,5]
-            Console.WriteLine(leetCodeClass.Pop());   // return 5, as 5 is the most frequent. The stack becomes [5,7,5,7,4].
-            Console.WriteLine(leetCodeClass.Pop());   // return 7, as 5 and 7 is the most frequent, but 7 is closest to the top. The stack becomes [5,7,5,4].
-            Console.WriteLine(leetCodeClass.Pop());   // return 5, as 5 is the most frequent. The stack becomes [5,7,4].
-            Console.WriteLine(leetCodeClass.Pop());   // return 4, as 4, 5 and 7 is the most frequent, but 4 is closest to the top. The stack becomes [5,7].
+            //FreqStackTask895 leetCodeClass = new FreqStackTask895();
+            //leetCodeClass.Push(5); // The stack is [5]
+            //leetCodeClass.Push(7); // The stack is [5,7]
+            //leetCodeClass.Push(5); // The stack is [5,7,5]
+            //leetCodeClass.Push(7); // The stack is [5,7,5,7]
+            //leetCodeClass.Push(4); // The stack is [5,7,5,7,4]
+            //leetCodeClass.Push(5); // The stack is [5,7,5,7,4,5]
+            //Console.WriteLine(leetCodeClass.Pop());   // return 5, as 5 is the most frequent. The stack becomes [5,7,5,7,4].
+            //Console.WriteLine(leetCodeClass.Pop());   // return 7, as 5 and 7 is the most frequent, but 7 is closest to the top. The stack becomes [5,7,5,4].
+            //Console.WriteLine(leetCodeClass.Pop());   // return 5, as 5 is the most frequent. The stack becomes [5,7,4].
+            //Console.WriteLine(leetCodeClass.Pop());   // return 4, as 4, 5 and 7 is the most frequent, but 4 is closest to the top. The stack becomes [5,7].
 
             ////(896.) Monotonic Array (EASY)
             //int[] nums = [1, 3, 2];
@@ -17672,6 +17672,16 @@ namespace ProblemSolving
             ////OR
 
             //Console.WriteLine(leetCodeAll.MinRange(a, b, c));
+
+            ////(4120.) Count Dominant Elements (EASY)
+            int[] nums = [1, 10, 2];
+
+            LeetCode_4120 classLeetCode = new LeetCode_4120();
+            Console.WriteLine(classLeetCode.CountDominantElements(nums));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.CountDominantElements(nums));
 
             ////(4125.) Find the Mirror Exception (EASY)
             //int[] nums = [19, 18, 18, 18, 91];
