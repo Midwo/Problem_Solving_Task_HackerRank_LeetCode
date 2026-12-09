@@ -39128,8 +39128,33 @@ namespace ProblemSolving
 
             return countDominant;
         }
+        public string[] AssignUmbrella(int[] rain)
+        {
+            string[] result = new string[rain.Length];
 
+            int countAlice = 0;
+            int countBob = 0;
 
+            for (int index = 0; index < rain.Length; index++)
+            {
+                if (rain[index] == 0)
+                {
+                    result[index] = "None";
+                }
+                else if (index + 1 < rain.Length && rain[index + 1] == 1 && countAlice <= countBob)
+                {
+                    countAlice++;
+                    result[index] = "Alice";
+                }
+                else
+                {
+                    countBob++;
+                    result[index] = "Bob";
+                }
+            }
+
+            return result;
+        }
 
 
 

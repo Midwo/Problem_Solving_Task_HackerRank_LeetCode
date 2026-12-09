@@ -17661,6 +17661,16 @@ namespace ProblemSolving
 
             //Console.WriteLine(leetCodeAll.CountConsistent(nums));
 
+            ////(4116.) Assign Umbrella on Rainy Days (EASY)
+            int[] rain = [1, 1, 0, 1, 1];
+
+            LeetCode_4116 classLeetCode = new LeetCode_4116();
+            Console.WriteLine(string.Join(',', classLeetCode.AssignUmbrella(rain)));
+
+            //OR
+
+            Console.WriteLine(string.Join(',', leetCodeAll.AssignUmbrella(rain)));
+
             ////(4117.) Minimum Range After Sum Operations (MEDIUM)
             //int a = 9;
             //int b = 2;
@@ -17674,14 +17684,14 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.MinRange(a, b, c));
 
             ////(4120.) Count Dominant Elements (EASY)
-            int[] nums = [1, 10, 2];
+            //int[] nums = [1, 10, 2];
 
-            LeetCode_4120 classLeetCode = new LeetCode_4120();
-            Console.WriteLine(classLeetCode.CountDominantElements(nums));
+            //LeetCode_4120 classLeetCode = new LeetCode_4120();
+            //Console.WriteLine(classLeetCode.CountDominantElements(nums));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.CountDominantElements(nums));
+            //Console.WriteLine(leetCodeAll.CountDominantElements(nums));
 
             ////(4125.) Find the Mirror Exception (EASY)
             //int[] nums = [19, 18, 18, 18, 91];
