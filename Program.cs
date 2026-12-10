@@ -12745,6 +12745,17 @@ namespace ProblemSolving
 
             //Console.WriteLine(leetCodeAll.PartitionArray(nums, k));
 
+            ////(2295.) Replace Elements in an Array (MEDIUM)
+            int[] nums = new int[] { 1, 2, 4, 6 };
+            int[][] operations = new int[][] { new int[] { 1, 3 }, new int[] { 4, 7 }, new int[] { 6, 1 } };
+
+            LeetCode_2295 classLeetCode = new LeetCode_2295();
+            Console.WriteLine(string.Join(',',classLeetCode.ArrayChange(nums, operations)));
+
+            //OR
+
+            Console.WriteLine(string.Join(',', leetCodeAll.ArrayChange(nums, operations)));
+
             ////(2299.) Strong Password Checker II (EASY)
             //string password = "IloveLe3tcode!";
 
@@ -17662,14 +17673,14 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.CountConsistent(nums));
 
             ////(4116.) Assign Umbrella on Rainy Days (EASY)
-            int[] rain = [1, 1, 0, 1, 1];
+            //int[] rain = [1, 1, 0, 1, 1];
 
-            LeetCode_4116 classLeetCode = new LeetCode_4116();
-            Console.WriteLine(string.Join(',', classLeetCode.AssignUmbrella(rain)));
+            //LeetCode_4116 classLeetCode = new LeetCode_4116();
+            //Console.WriteLine(string.Join(',', classLeetCode.AssignUmbrella(rain)));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(string.Join(',', leetCodeAll.AssignUmbrella(rain)));
+            //Console.WriteLine(string.Join(',', leetCodeAll.AssignUmbrella(rain)));
 
             ////(4117.) Minimum Range After Sum Operations (MEDIUM)
             //int a = 9;
