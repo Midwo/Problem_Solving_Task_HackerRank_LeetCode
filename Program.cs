@@ -12746,15 +12746,15 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.PartitionArray(nums, k));
 
             ////(2295.) Replace Elements in an Array (MEDIUM)
-            int[] nums = new int[] { 1, 2, 4, 6 };
-            int[][] operations = new int[][] { new int[] { 1, 3 }, new int[] { 4, 7 }, new int[] { 6, 1 } };
+            //int[] nums = new int[] { 1, 2, 4, 6 };
+            //int[][] operations = new int[][] { new int[] { 1, 3 }, new int[] { 4, 7 }, new int[] { 6, 1 } };
 
-            LeetCode_2295 classLeetCode = new LeetCode_2295();
-            Console.WriteLine(string.Join(',',classLeetCode.ArrayChange(nums, operations)));
+            //LeetCode_2295 classLeetCode = new LeetCode_2295();
+            //Console.WriteLine(string.Join(',',classLeetCode.ArrayChange(nums, operations)));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(string.Join(',', leetCodeAll.ArrayChange(nums, operations)));
+            //Console.WriteLine(string.Join(',', leetCodeAll.ArrayChange(nums, operations)));
 
             ////(2299.) Strong Password Checker II (EASY)
             //string password = "IloveLe3tcode!";
@@ -17395,6 +17395,17 @@ namespace ProblemSolving
             ////OR
 
             //Console.WriteLine(leetCodeAll.DigitFrequencyScore(n));
+
+            ////(3954.) Sum of Compatible Numbers in Range I (EASY)
+            int n = 6;
+            int k = 2;
+
+            LeetCode_3954 classLeetCode = new LeetCode_3954();
+            Console.WriteLine(classLeetCode.SumOfGoodIntegers(n, k));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.SumOfGoodIntegers(n, k));
 
             ////(3959.) Check Good Integer (EASY)
             //int n = 1000;
