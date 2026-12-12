@@ -16836,6 +16836,16 @@ namespace ProblemSolving
 
             //Console.WriteLine(string.Join(',', leetCodeAll.FindMissingElements(nums)));
 
+            ////(3732.) Maximum Product of Three Elements After One Replacement (MEDIUM)
+            int[] nums = [-4, -2, -1, -3];
+
+            LeetCode_3732 classLeetCode = new LeetCode_3732();
+            Console.WriteLine(classLeetCode.MaxProduct(nums));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.MaxProductTask3732(nums));
+
             ////(3736.) Minimum Moves to Equal Array Elements III (EASY)
             //int[] nums = [2, 1, 3];
 
@@ -17397,15 +17407,15 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.DigitFrequencyScore(n));
 
             ////(3954.) Sum of Compatible Numbers in Range I (EASY)
-            int n = 6;
-            int k = 2;
+            //int n = 6;
+            //int k = 2;
 
-            LeetCode_3954 classLeetCode = new LeetCode_3954();
-            Console.WriteLine(classLeetCode.SumOfGoodIntegers(n, k));
+            //LeetCode_3954 classLeetCode = new LeetCode_3954();
+            //Console.WriteLine(classLeetCode.SumOfGoodIntegers(n, k));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.SumOfGoodIntegers(n, k));
+            //Console.WriteLine(leetCodeAll.SumOfGoodIntegers(n, k));
 
             ////(3959.) Check Good Integer (EASY)
             //int n = 1000;
