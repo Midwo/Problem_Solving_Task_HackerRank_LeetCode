@@ -11226,6 +11226,17 @@ namespace ProblemSolving
 
             //Console.WriteLine(leetCodeAll.LargestOddNumber(num));
 
+            ////(1905.) Count Sub Islands (MEDIUM)
+            int[][] grid1 = new int[][] { new int[] { 1, 1, 1, 0, 0 }, new int[] { 0, 1, 1, 1, 1 }, new int[] { 0, 0, 0, 0, 0 }, new int[] { 1, 0, 0, 0, 0 }, new int[] { 1, 1, 0, 1, 1 } };
+            int[][] grid2 = new int[][] { new int[] { 1, 1, 1, 0, 0 }, new int[] { 0, 0, 1, 1, 1 }, new int[] { 0, 1, 0, 0, 0 }, new int[] { 1, 0, 1, 1, 0 }, new int[] { 0, 1, 0, 1, 0 } };
+
+            LeetCode_1905 classLeetCode = new LeetCode_1905();
+            Console.WriteLine(classLeetCode.CountSubIslands(grid1, grid2));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.CountSubIslands(grid1, grid2));
+
             ////(1907.) Count Salary Categories (MEDIUM)
             //string SqlQuery =
             //    @"
@@ -16837,14 +16848,14 @@ namespace ProblemSolving
             //Console.WriteLine(string.Join(',', leetCodeAll.FindMissingElements(nums)));
 
             ////(3732.) Maximum Product of Three Elements After One Replacement (MEDIUM)
-            int[] nums = [-4, -2, -1, -3];
+            //int[] nums = [-4, -2, -1, -3];
 
-            LeetCode_3732 classLeetCode = new LeetCode_3732();
-            Console.WriteLine(classLeetCode.MaxProduct(nums));
+            //LeetCode_3732 classLeetCode = new LeetCode_3732();
+            //Console.WriteLine(classLeetCode.MaxProduct(nums));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.MaxProductTask3732(nums));
+            //Console.WriteLine(leetCodeAll.MaxProductTask3732(nums));
 
             ////(3736.) Minimum Moves to Equal Array Elements III (EASY)
             //int[] nums = [2, 1, 3];
