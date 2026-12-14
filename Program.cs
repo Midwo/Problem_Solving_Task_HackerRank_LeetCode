@@ -11227,15 +11227,15 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.LargestOddNumber(num));
 
             ////(1905.) Count Sub Islands (MEDIUM)
-            int[][] grid1 = new int[][] { new int[] { 1, 1, 1, 0, 0 }, new int[] { 0, 1, 1, 1, 1 }, new int[] { 0, 0, 0, 0, 0 }, new int[] { 1, 0, 0, 0, 0 }, new int[] { 1, 1, 0, 1, 1 } };
-            int[][] grid2 = new int[][] { new int[] { 1, 1, 1, 0, 0 }, new int[] { 0, 0, 1, 1, 1 }, new int[] { 0, 1, 0, 0, 0 }, new int[] { 1, 0, 1, 1, 0 }, new int[] { 0, 1, 0, 1, 0 } };
+            //int[][] grid1 = new int[][] { new int[] { 1, 1, 1, 0, 0 }, new int[] { 0, 1, 1, 1, 1 }, new int[] { 0, 0, 0, 0, 0 }, new int[] { 1, 0, 0, 0, 0 }, new int[] { 1, 1, 0, 1, 1 } };
+            //int[][] grid2 = new int[][] { new int[] { 1, 1, 1, 0, 0 }, new int[] { 0, 0, 1, 1, 1 }, new int[] { 0, 1, 0, 0, 0 }, new int[] { 1, 0, 1, 1, 0 }, new int[] { 0, 1, 0, 1, 0 } };
 
-            LeetCode_1905 classLeetCode = new LeetCode_1905();
-            Console.WriteLine(classLeetCode.CountSubIslands(grid1, grid2));
+            //LeetCode_1905 classLeetCode = new LeetCode_1905();
+            //Console.WriteLine(classLeetCode.CountSubIslands(grid1, grid2));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.CountSubIslands(grid1, grid2));
+            //Console.WriteLine(leetCodeAll.CountSubIslands(grid1, grid2));
 
             ////(1907.) Count Salary Categories (MEDIUM)
             //string SqlQuery =
@@ -11906,6 +11906,21 @@ namespace ProblemSolving
             ////OR
 
             //Console.WriteLine(leetCodeAll.MinimumBuckets(hamsters));
+
+            ////(2088.) Count Fertile Pyramids in a Land (MEDIUM)
+            int[][] grid = new int[][] { 
+                new int[] { 1, 1, 1, 1, 0 }, 
+                new int[] { 1, 1, 1, 1, 1 }, 
+                new int[] { 1, 1, 1, 1, 1 }, 
+                new int[] { 0, 1, 0, 0, 1 } 
+            }; 
+
+            LeetCode_2088 classLeetCode = new LeetCode_2088();
+            Console.WriteLine(classLeetCode.CountPyramids(grid));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.CountPyramids(grid));
 
             ////(2089.) Find Target Indices After Sorting Array (EASY)
             //int[] nums = [1, 2, 5, 2, 3];
