@@ -5842,6 +5842,16 @@ namespace ProblemSolving
 
             //Console.WriteLine(string.Join(',', result1));
 
+            ////(647.) Palindromic Substrings (MEDIUM)
+            string s = "aaaaa";
+
+            LeetCode_647 classLeetCode = new LeetCode_647();
+            Console.WriteLine(classLeetCode.CountSubstrings(s));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.CountSubstrings(s));
+
             ////(653.) Two Sum IV - Input is a BST (EASY)
             //TreeNode root = new TreeNode(5);
             //root.left = new TreeNode(3);
@@ -11908,19 +11918,19 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.MinimumBuckets(hamsters));
 
             ////(2088.) Count Fertile Pyramids in a Land (MEDIUM)
-            int[][] grid = new int[][] { 
-                new int[] { 1, 1, 1, 1, 0 }, 
-                new int[] { 1, 1, 1, 1, 1 }, 
-                new int[] { 1, 1, 1, 1, 1 }, 
-                new int[] { 0, 1, 0, 0, 1 } 
-            }; 
+            //int[][] grid = new int[][] { 
+            //    new int[] { 1, 1, 1, 1, 0 }, 
+            //    new int[] { 1, 1, 1, 1, 1 }, 
+            //    new int[] { 1, 1, 1, 1, 1 }, 
+            //    new int[] { 0, 1, 0, 0, 1 } 
+            //}; 
 
-            LeetCode_2088 classLeetCode = new LeetCode_2088();
-            Console.WriteLine(classLeetCode.CountPyramids(grid));
+            //LeetCode_2088 classLeetCode = new LeetCode_2088();
+            //Console.WriteLine(classLeetCode.CountPyramids(grid));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.CountPyramids(grid));
+            //Console.WriteLine(leetCodeAll.CountPyramids(grid));
 
             ////(2089.) Find Target Indices After Sorting Array (EASY)
             //int[] nums = [1, 2, 5, 2, 3];
