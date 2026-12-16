@@ -48,9 +48,9 @@ namespace ProblemSolving.LeetCode
 
             public void Increment(int k, int val)
             {
-                int lenght = Math.Min(k, _currSize);
+                int length = Math.Min(k, _currSize);
 
-                for (int i = 0; i < lenght; i++) 
+                for (int i = 0; i < length; i++) 
                 {
                     _customStackTable[i] += val;
                 }

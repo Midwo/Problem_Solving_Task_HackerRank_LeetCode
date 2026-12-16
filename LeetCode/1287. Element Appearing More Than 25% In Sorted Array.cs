@@ -11,10 +11,10 @@ namespace ProblemSolving.LeetCode
         ////(1287.) Element Appearing More Than 25% In Sorted Array (EASY)
         public int FindSpecialInteger(int[] arr)
         {
-            int lenght = arr.Length;
-            int size = lenght / 4;
+            int length = arr.Length;
+            int size = length / 4;
 
-            for (int i = 0; i < lenght - size; i++)
+            for (int i = 0; i < length - size; i++)
             {
                 if (arr[i] == arr[i + size])
                 {

@@ -14,9 +14,9 @@ namespace ProblemSolving.LeetCode
             int count0 = 0;
             int count1 = 0;
             int maxScore = 0;
-            int lenght = s.Length;
+            int length = s.Length;
 
-            for (int i = 0; i < lenght; i++)
+            for (int i = 0; i < length; i++)
             {
                 if (s[i] == '1')
                 {
@@ -24,7 +24,7 @@ namespace ProblemSolving.LeetCode
                 }
             }
 
-            for (int i = 0; i < lenght-1; i++)
+            for (int i = 0; i < length-1; i++)
             {
                 if (s[i] == '0')
                 {

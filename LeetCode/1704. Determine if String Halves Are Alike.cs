@@ -12,8 +12,8 @@ namespace ProblemSolving.LeetCode
         public bool HalvesAreAlike(string s)
         {
             HashSet<char> sets = new HashSet<char>() { 'a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U' };
-            int lenght = s.Length;
-            int diff = lenght / 2;
+            int length = s.Length;
+            int diff = length / 2;
             int countFirstSector = 0;
             int countSecondSector = 0;
 

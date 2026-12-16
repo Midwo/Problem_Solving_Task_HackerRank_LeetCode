@@ -13,11 +13,11 @@ namespace ProblemSolving.LeetCode
         {
             ////Solution 1
             int countCorrectSubstrings = 0;
-            int lenght = s.Length;
+            int length = s.Length;
 
             int[] indexCharABC = [-1,-1,-1];
 
-            for (int index = 0; index < lenght; index++)
+            for (int index = 0; index < length; index++)
             {
                 indexCharABC[s[index] - 'a'] = index;
 
@@ -34,15 +34,15 @@ namespace ProblemSolving.LeetCode
 
             ////Solution 2
             //int countCorrectSubstrings = 0;
-            //int lenght = s.Length;
+            //int length = s.Length;
 
-            //for (int indexStart = 0; indexStart < lenght-2; indexStart++)
+            //for (int indexStart = 0; indexStart < length-2; indexStart++)
             //{
             //    bool charA = false;
             //    bool charB = false;
             //    bool charC = false;
 
-            //    for (int index = indexStart; index < lenght; index++)
+            //    for (int index = indexStart; index < length; index++)
             //    {
             //        int currChar = s[index];
 
@@ -55,7 +55,7 @@ namespace ProblemSolving.LeetCode
 
             //        if(charA && charB && charC)
             //        {
-            //            countCorrectSubstrings += lenght - index;
+            //            countCorrectSubstrings += length - index;
             //            break;
             //        }
             //    }

@@ -12,17 +12,17 @@ namespace ProblemSolving.LeetCode
         public int[][] FlipAndInvertImage(int[][] image)
         {
             int countRows = image.Length;
-            int lenght = image[0].Length;
+            int length = image[0].Length;
 
-            for (int i = 0; i < lenght; i++)
+            for (int i = 0; i < length; i++)
             {
-                for (int j = 0; j < lenght/2; j++)
+                for (int j = 0; j < length/2; j++)
                 {
                     int temp = image[i][j];
-                    image[i][j] = image[i][lenght-1-j];
-                    image[i][lenght - 1 - j] = temp;
+                    image[i][j] = image[i][length-1-j];
+                    image[i][length - 1 - j] = temp;
                 }
-                for (int j = 0; j < lenght; j++)
+                for (int j = 0; j < length; j++)
                 {
                     if (image[i][j] == 0)
                     {

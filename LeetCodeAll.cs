@@ -259,16 +259,16 @@ namespace ProblemSolving
         public int LengthOfLastWord(string s)
         {
             s = s.Trim();
-            int lenght = -1;
+            int length = -1;
             for (int i = s.Length - 1; i > 0; i--)
             {
                 if (s[i] == ' ')
                 {
-                    lenght = s.Length - 1 - i;
+                    length = s.Length - 1 - i;
                     break;
                 }
             }
-            return lenght == -1 ? s.Length : lenght;
+            return length == -1 ? s.Length : length;
         }
         public int[] PlusOne(int[] digits)
         {
@@ -5226,20 +5226,20 @@ namespace ProblemSolving
         }
         public bool IsOneBitCharacter(int[] bits)
         {
-            int lenght = bits.Length - 1;
+            int length = bits.Length - 1;
 
-            if (bits[lenght] == 1)
+            if (bits[length] == 1)
             {
                 return false;
             }
-            int howManyRest = lenght;
+            int howManyRest = length;
 
-            for (int i = 0; i < lenght; i++)
+            for (int i = 0; i < length; i++)
             {
                 if (bits[i] == 1)
                 {
                     i++;
-                    if (i == lenght)
+                    if (i == length)
                     {
                         return false;
                     }
@@ -5954,17 +5954,17 @@ namespace ProblemSolving
         public int[][] FlipAndInvertImage(int[][] image)
         {
             int countRows = image.Length;
-            int lenght = image[0].Length;
+            int length = image[0].Length;
 
-            for (int i = 0; i < lenght; i++)
+            for (int i = 0; i < length; i++)
             {
-                for (int j = 0; j < lenght / 2; j++)
+                for (int j = 0; j < length / 2; j++)
                 {
                     int temp = image[i][j];
-                    image[i][j] = image[i][lenght - 1 - j];
-                    image[i][lenght - 1 - j] = temp;
+                    image[i][j] = image[i][length - 1 - j];
+                    image[i][length - 1 - j] = temp;
                 }
-                for (int j = 0; j < lenght; j++)
+                for (int j = 0; j < length; j++)
                 {
                     if (image[i][j] == 0)
                     {
@@ -6705,21 +6705,21 @@ namespace ProblemSolving
         {
             char[] charS = s.ToCharArray();
 
-            int lenght = s.Length;
+            int length = s.Length;
 
-            for (int i = 0; i < lenght; i++)
+            for (int i = 0; i < length; i++)
             {
                 char currChar = s[i];
                 if (currChar > 64 && currChar < 91 || currChar > 96 && currChar < 123)
                 {
-                    for (int j = lenght - 1; j >= i; j--)
+                    for (int j = length - 1; j >= i; j--)
                     {
                         char currNewChar = s[j];
                         if (currNewChar > 64 && currNewChar < 91 || currNewChar > 96 && currNewChar < 123)
                         {
                             charS[i] = currNewChar;
                             charS[j] = currChar;
-                            lenght = j;
+                            length = j;
                             break;
                         }
 
@@ -12829,7 +12829,7 @@ namespace ProblemSolving
                                                         32768, 65536, 131072, 262144, 524288, 1048576, 2097152, 4194304, 8388608,
                                                         16777216, 33554432, 67108864, 134217728, 268435456, 536870912, 1073741824 };
             List<int> listActivePowers = new List<int>();
-            int lenght = binaryValueN.Length;
+            int length = binaryValueN.Length;
             int indexBinaryValueN = 0;
 
             for (int i = binaryValueN.Length - 1; i >= 0; i--)
@@ -19597,10 +19597,10 @@ namespace ProblemSolving
         }
         public int FindSpecialInteger(int[] arr)
         {
-            int lenght = arr.Length;
-            int size = lenght / 4;
+            int length = arr.Length;
+            int size = length / 4;
 
-            for (int i = 0; i < lenght - size; i++)
+            for (int i = 0; i < length - size; i++)
             {
                 if (arr[i] == arr[i + size])
                 {
@@ -21394,8 +21394,8 @@ namespace ProblemSolving
         public bool HalvesAreAlike(string s)
         {
             HashSet<char> sets = new HashSet<char>() { 'a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U' };
-            int lenght = s.Length;
-            int diff = lenght / 2;
+            int length = s.Length;
+            int diff = length / 2;
             int countFirstSector = 0;
             int countSecondSector = 0;
 
@@ -21780,12 +21780,12 @@ namespace ProblemSolving
         public IList<string> StringMatching(string[] words)
         {
             List<string> result = new List<string>();
-            int lenght = words.Length;
+            int length = words.Length;
 
-            for (int i = 0; i < lenght; i++)
+            for (int i = 0; i < length; i++)
             {
                 string currWord = words[i];
-                for (int j = 0; j < lenght; j++)
+                for (int j = 0; j < length; j++)
                 {
                     if (j != i && words[j].Contains(currWord))
                     {
@@ -22584,9 +22584,9 @@ namespace ProblemSolving
             int count0 = 0;
             int count1 = 0;
             int maxScore = 0;
-            int lenght = s.Length;
+            int length = s.Length;
 
-            for (int i = 0; i < lenght; i++)
+            for (int i = 0; i < length; i++)
             {
                 if (s[i] == '1')
                 {
@@ -22594,7 +22594,7 @@ namespace ProblemSolving
                 }
             }
 
-            for (int i = 0; i < lenght - 1; i++)
+            for (int i = 0; i < length - 1; i++)
             {
                 if (s[i] == '0')
                 {
@@ -22613,10 +22613,10 @@ namespace ProblemSolving
         {
             long score = 0;
             int index = 0;
-            int lenght = values.Length;
-            bool[] visited = new bool[lenght];
+            int length = values.Length;
+            bool[] visited = new bool[length];
 
-            while (index >= 0 && index < lenght && !visited[index])
+            while (index >= 0 && index < length && !visited[index])
             {
                 visited[index] = true;
                 if (instructions[index][0] == 'j')
@@ -25280,8 +25280,8 @@ namespace ProblemSolving
         {
             bool[] valueStatus = new bool[k + 1];
             int countTrueValueStatus = 0;
-            int lenght = nums.Count;
-            int indexNums = lenght - 1;
+            int length = nums.Count;
+            int indexNums = length - 1;
             int currValue = 0;
 
             while (countTrueValueStatus != k)
@@ -25294,7 +25294,7 @@ namespace ProblemSolving
                 }
             }
 
-            return lenght - indexNums - 1;
+            return length - indexNums - 1;
         }
         public IList<int> FindLonely(int[] nums)
         {
@@ -25988,11 +25988,11 @@ namespace ProblemSolving
         {
             string nBinaryRepresentation = Convert.ToString(n, 2);
             int miniumFlips = 0;
-            int lenght = nBinaryRepresentation.Length;
+            int length = nBinaryRepresentation.Length;
 
-            for (int i = 0; i < lenght; i++)
+            for (int i = 0; i < length; i++)
             {
-                if (nBinaryRepresentation[i] != nBinaryRepresentation[lenght - 1 - i])
+                if (nBinaryRepresentation[i] != nBinaryRepresentation[length - 1 - i])
                 {
                     miniumFlips++;
                 }
@@ -26280,9 +26280,9 @@ namespace ProblemSolving
 
             public void Increment(int k, int val)
             {
-                int lenght = Math.Min(k, _currSize);
+                int length = Math.Min(k, _currSize);
 
-                for (int i = 0; i < lenght; i++)
+                for (int i = 0; i < length; i++)
                 {
                     _customStackTable[i] += val;
                 }
@@ -26290,12 +26290,12 @@ namespace ProblemSolving
         }
         public int EqualPairs(int[][] grid)
         {
-            int lenght = grid.Length;
+            int length = grid.Length;
             Dictionary<string, int> dictionaryRows = new Dictionary<string, int>();
             int countEqualPairs = 0;
 
 
-            for (int indexRow = 0; indexRow < lenght; indexRow++)
+            for (int indexRow = 0; indexRow < length; indexRow++)
             {
                 string currCol = string.Join(',', grid[indexRow]);
                 if (dictionaryRows.ContainsKey(currCol))
@@ -26308,10 +26308,10 @@ namespace ProblemSolving
                 }
             }
 
-            for (int indexCol = 0; indexCol < lenght; indexCol++)
+            for (int indexCol = 0; indexCol < length; indexCol++)
             {
-                int[] currColArr = new int[lenght];
-                for (int indexRow = 0; indexRow < lenght; indexRow++)
+                int[] currColArr = new int[length];
+                for (int indexRow = 0; indexRow < length; indexRow++)
                 {
                     currColArr[indexRow] = grid[indexRow][indexCol];
                 }
@@ -26705,12 +26705,12 @@ namespace ProblemSolving
         }
         public int SumCounts(IList<int> nums)
         {
-            int lenght = nums.Count;
+            int length = nums.Count;
             int result = 0;
-            for (int indexStart = 0; indexStart < lenght; indexStart++)
+            for (int indexStart = 0; indexStart < length; indexStart++)
             {
                 HashSet<int> set = new HashSet<int>();
-                for (int currIndex = indexStart; currIndex < lenght; currIndex++)
+                for (int currIndex = indexStart; currIndex < length; currIndex++)
                 {
                     set.Add(nums[currIndex]);
                     result += (int)Math.Pow(set.Count, 2);
@@ -33249,11 +33249,11 @@ namespace ProblemSolving
         public int MinimumRightShifts(IList<int> nums)
         {
             bool shiftDetect = false;
-            int lenght = nums.Count;
+            int length = nums.Count;
             int lastValue = -1;
             int indexShift = -1;
 
-            for (int index = 0; index < lenght; index++)
+            for (int index = 0; index < length; index++)
             {
                 int currValue = nums[index];
                 if (lastValue > currValue)
@@ -33265,22 +33265,22 @@ namespace ProblemSolving
                 lastValue = currValue;
             }
 
-            if (shiftDetect && nums[0] < nums[lenght - 1])
+            if (shiftDetect && nums[0] < nums[length - 1])
             {
                 return -1;
             }
 
-            return shiftDetect == false ? 0 : lenght - indexShift;
+            return shiftDetect == false ? 0 : length - indexShift;
         }
         public int NumberOfSubstrings(string s)
         {
             ////Solution 1
             int countCorrectSubstrings = 0;
-            int lenght = s.Length;
+            int length = s.Length;
 
             int[] indexCharABC = [-1, -1, -1];
 
-            for (int index = 0; index < lenght; index++)
+            for (int index = 0; index < length; index++)
             {
                 indexCharABC[s[index] - 'a'] = index;
 
@@ -33297,15 +33297,15 @@ namespace ProblemSolving
 
             ////Solution 2
             //int countCorrectSubstrings = 0;
-            //int lenght = s.Length;
+            //int length = s.Length;
 
-            //for (int indexStart = 0; indexStart < lenght-2; indexStart++)
+            //for (int indexStart = 0; indexStart < length-2; indexStart++)
             //{
             //    bool charA = false;
             //    bool charB = false;
             //    bool charC = false;
 
-            //    for (int index = indexStart; index < lenght; index++)
+            //    for (int index = indexStart; index < length; index++)
             //    {
             //        int currChar = s[index];
 
@@ -33318,7 +33318,7 @@ namespace ProblemSolving
 
             //        if(charA && charB && charC)
             //        {
-            //            countCorrectSubstrings += lenght - index;
+            //            countCorrectSubstrings += length - index;
             //            break;
             //        }
             //    }
@@ -35294,7 +35294,7 @@ namespace ProblemSolving
         }
         public int AbsDifference(int[] nums, int k)
         {
-            int lenght = nums.Length;
+            int length = nums.Length;
 
             Array.Sort(nums);
 
@@ -35302,7 +35302,7 @@ namespace ProblemSolving
 
             for (int index = 0; index < k; index++)
             {
-                absDifference += nums[lenght - 1 - index] - nums[index];
+                absDifference += nums[length - 1 - index] - nums[index];
             }
 
             return absDifference;
@@ -35732,15 +35732,15 @@ namespace ProblemSolving
         }
         public int MinSumOfLengths(int[] arr, int target)
         {
-            int lenght = arr.Length;
-            int[] bestLeft = new int[lenght];
-            int[] bestRight = new int[lenght];
+            int length = arr.Length;
+            int[] bestLeft = new int[length];
+            int[] bestRight = new int[length];
 
             int sum = 0;
             int lastCorrectIndexSum = 0;
             int bestLenght = 0;
 
-            for (int currIndex = 0; currIndex < lenght; currIndex++)
+            for (int currIndex = 0; currIndex < length; currIndex++)
             {
                 sum += arr[currIndex];
 
@@ -35771,14 +35771,14 @@ namespace ProblemSolving
                 bestLeft[currIndex] = bestLenght;
             }
 
-            if (bestLeft[lenght - 1] == 0)
+            if (bestLeft[length - 1] == 0)
                 return -1;
 
             sum = 0;
-            lastCorrectIndexSum = lenght - 1;
+            lastCorrectIndexSum = length - 1;
             bestLenght = 0;
 
-            for (int currIndex = lenght - 1; currIndex >= 0; currIndex--)
+            for (int currIndex = length - 1; currIndex >= 0; currIndex--)
             {
                 sum += arr[currIndex];
 
@@ -35811,7 +35811,7 @@ namespace ProblemSolving
 
             int minSumOfLengths = int.MaxValue;
 
-            for (int index = 0; index < lenght - 1; index++)
+            for (int index = 0; index < length - 1; index++)
             {
                 if (bestLeft[index] > 0 && bestRight[index + 1] > 0)
                     minSumOfLengths = Math.Min(minSumOfLengths, bestRight[index + 1] + bestLeft[index]);

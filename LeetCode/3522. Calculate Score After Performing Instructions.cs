@@ -13,10 +13,10 @@ namespace ProblemSolving.LeetCode
         {
             long score = 0;
             int index = 0;
-            int lenght = values.Length;
-            bool[] visited = new bool[lenght];
+            int length = values.Length;
+            bool[] visited = new bool[length];
 
-            while(index >= 0 && index < lenght && !visited[index])
+            while(index >= 0 && index < length && !visited[index])
             {
                 visited[index] = true;
                 if (instructions[index][0] == 'j')

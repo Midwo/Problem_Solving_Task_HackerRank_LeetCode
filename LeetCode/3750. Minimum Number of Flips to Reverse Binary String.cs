@@ -13,11 +13,11 @@ namespace ProblemSolving.LeetCode
         {
             string nBinaryRepresentation = Convert.ToString(n, 2);
             int miniumFlips = 0;
-            int lenght = nBinaryRepresentation.Length;
+            int length = nBinaryRepresentation.Length;
 
-            for (int i = 0; i < lenght; i++) 
+            for (int i = 0; i < length; i++) 
             { 
-                if (nBinaryRepresentation[i] != nBinaryRepresentation[lenght - 1 - i])
+                if (nBinaryRepresentation[i] != nBinaryRepresentation[length - 1 - i])
                 {
                     miniumFlips++;
                 }

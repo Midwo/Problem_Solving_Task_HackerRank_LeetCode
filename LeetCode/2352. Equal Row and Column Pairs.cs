@@ -11,12 +11,12 @@ namespace ProblemSolving.LeetCode
         ////(2352.) Equal Row and Column Pairs (MEDIUM)
         public int EqualPairs(int[][] grid)
         {
-            int lenght = grid.Length;
+            int length = grid.Length;
             Dictionary<string, int> dictionaryRows = new Dictionary<string, int>();
             int countEqualPairs = 0;
 
 
-            for (int indexRow = 0; indexRow < lenght; indexRow++)
+            for (int indexRow = 0; indexRow < length; indexRow++)
             {
                 string currCol = string.Join(',',grid[indexRow]);
                 if (dictionaryRows.ContainsKey(currCol))
@@ -29,10 +29,10 @@ namespace ProblemSolving.LeetCode
                 }
             }
 
-            for (int indexCol = 0; indexCol < lenght; indexCol++)
+            for (int indexCol = 0; indexCol < length; indexCol++)
             {
-                int[] currColArr = new int[lenght];
-                for (int indexRow = 0; indexRow < lenght; indexRow++)
+                int[] currColArr = new int[length];
+                for (int indexRow = 0; indexRow < length; indexRow++)
                 {
                     currColArr[indexRow] = grid[indexRow][indexCol];
                 }

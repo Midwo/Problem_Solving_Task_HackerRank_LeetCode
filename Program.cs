@@ -5843,14 +5843,14 @@ namespace ProblemSolving
             //Console.WriteLine(string.Join(',', result1));
 
             ////(647.) Palindromic Substrings (MEDIUM)
-            string s = "aaaaa";
+            //string s = "aaaaa";
 
-            LeetCode_647 classLeetCode = new LeetCode_647();
-            Console.WriteLine(classLeetCode.CountSubstrings(s));
+            //LeetCode_647 classLeetCode = new LeetCode_647();
+            //Console.WriteLine(classLeetCode.CountSubstrings(s));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.CountSubstrings(s));
+            //Console.WriteLine(leetCodeAll.CountSubstrings(s));
 
             ////(653.) Two Sum IV - Input is a BST (EASY)
             //TreeNode root = new TreeNode(5);

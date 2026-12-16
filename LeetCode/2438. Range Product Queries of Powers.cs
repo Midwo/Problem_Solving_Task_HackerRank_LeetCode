@@ -18,7 +18,7 @@ namespace ProblemSolving.LeetCode
                                                         32768, 65536, 131072, 262144, 524288, 1048576, 2097152, 4194304, 8388608,
                                                         16777216, 33554432, 67108864, 134217728, 268435456, 536870912, 1073741824 };
             List<int> listActivePowers = new List<int>();
-            int lenght = binaryValueN.Length;
+            int length = binaryValueN.Length;
             int indexBinaryValueN = 0;
 
             for (int i = binaryValueN.Length-1; i >= 0; i--)

@@ -15,21 +15,21 @@ namespace ProblemSolving.LeetCode
         {
             char[] charS = s.ToCharArray();
 
-            int lenght = s.Length;
+            int length = s.Length;
 
-            for (int i = 0; i < lenght; i++)
+            for (int i = 0; i < length; i++)
             {
                 char currChar = s[i];
                 if (currChar > 64 && currChar < 91 || currChar > 96 && currChar < 123)
                 {
-                    for (int j = lenght - 1; j >= i; j--)
+                    for (int j = length - 1; j >= i; j--)
                     {
                         char currNewChar = s[j];
                         if (currNewChar > 64 && currNewChar < 91 || currNewChar > 96 && currNewChar < 123)
                         {
                             charS[i] = currNewChar;
                             charS[j] = currChar;
-                            lenght = j;
+                            length = j;
                             break;
                         }
 

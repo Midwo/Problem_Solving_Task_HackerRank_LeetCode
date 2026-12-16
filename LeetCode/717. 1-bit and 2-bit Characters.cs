@@ -11,20 +11,20 @@ namespace ProblemSolving.LeetCode
         ////(717.) 1-bit and 2-bit Characters (EASY)
         public bool IsOneBitCharacter(int[] bits)
         {
-            int lenght = bits.Length-1;
+            int length = bits.Length-1;
 
-            if (bits[lenght] == 1)
+            if (bits[length] == 1)
             {
                 return false;
             }
-            int howManyRest = lenght;
+            int howManyRest = length;
            
-            for (int i = 0; i < lenght; i++)
+            for (int i = 0; i < length; i++)
             {
                 if (bits[i] == 1)
                 {
                     i++;
-                    if (i == lenght)
+                    if (i == length)
                     {
                         return false;
                     }

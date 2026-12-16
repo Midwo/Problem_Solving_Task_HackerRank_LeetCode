@@ -1847,12 +1847,12 @@ namespace ProblemSolving
 
             ////Solution 2 (Old)
 
-            //long lenght = arr.Count;
+            //long length = arr.Count;
             //long total = arr.Sum();
             //long leftSum = 0;
             //long rightSum = total;
 
-            //for (int i = 0; i < lenght; i++)
+            //for (int i = 0; i < length; i++)
             //{
             //    rightSum -= arr[i];
             //    int leftIndex = (i == 0) ? 0 : i - 1;
@@ -3413,19 +3413,19 @@ namespace ProblemSolving
         public int beautifulTriplets(int d, List<int> arr)
         {
             ////Solution 1(New - Better)
-            int lenght = arr.Count;
+            int length = arr.Count;
             int countBeautifulTriplets = 0;
 
-            for (int indexFirstValue = 0; indexFirstValue < lenght - 2; indexFirstValue++)
+            for (int indexFirstValue = 0; indexFirstValue < length - 2; indexFirstValue++)
             {
                 int firstseachrValue = arr[indexFirstValue] + d;
 
-                for (int indexSecondValue = indexFirstValue + 1; indexSecondValue < lenght - 1; indexSecondValue++)
+                for (int indexSecondValue = indexFirstValue + 1; indexSecondValue < length - 1; indexSecondValue++)
                 {
                     if (arr[indexSecondValue] == firstseachrValue)
                     {
                         int secondSearchValue = firstseachrValue + d;
-                        for (int indexLastValue = indexSecondValue + 1; indexLastValue < lenght; indexLastValue++)
+                        for (int indexLastValue = indexSecondValue + 1; indexLastValue < length; indexLastValue++)
                         {
                             if (secondSearchValue == arr[indexLastValue])
                                 countBeautifulTriplets++;

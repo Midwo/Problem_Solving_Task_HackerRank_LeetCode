@@ -12,19 +12,19 @@ namespace ProblemSolving.HackerRank
         public int beautifulTriplets(int d, List<int> arr)
         {
             ////Solution 1(New - Better)
-            int lenght = arr.Count;
+            int length = arr.Count;
             int countBeautifulTriplets = 0;
 
-            for (int indexFirstValue = 0; indexFirstValue < lenght - 2; indexFirstValue++)
+            for (int indexFirstValue = 0; indexFirstValue < length - 2; indexFirstValue++)
             {
                 int firstseachrValue = arr[indexFirstValue] + d;
 
-                for (int indexSecondValue = indexFirstValue + 1; indexSecondValue < lenght - 1; indexSecondValue++)
+                for (int indexSecondValue = indexFirstValue + 1; indexSecondValue < length - 1; indexSecondValue++)
                 {
                     if (arr[indexSecondValue] == firstseachrValue)
                     {
                         int secondSearchValue = firstseachrValue + d;
-                        for (int indexLastValue = indexSecondValue + 1; indexLastValue < lenght; indexLastValue++)
+                        for (int indexLastValue = indexSecondValue + 1; indexLastValue < length; indexLastValue++)
                         {
                             if (secondSearchValue == arr[indexLastValue])
                                 countBeautifulTriplets++;

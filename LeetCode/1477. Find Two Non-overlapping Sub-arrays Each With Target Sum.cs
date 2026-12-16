@@ -12,15 +12,15 @@ namespace ProblemSolving.LeetCode
         ////(1477.) Find Two Non-overlapping Sub-arrays Each With Target Sum (MEDIUM)
         public int MinSumOfLengths(int[] arr, int target)
         {
-            int lenght = arr.Length;
-            int[] bestLeft = new int[lenght];
-            int[] bestRight = new int[lenght];
+            int length = arr.Length;
+            int[] bestLeft = new int[length];
+            int[] bestRight = new int[length];
 
             int sum = 0;
             int lastCorrectIndexSum = 0;
             int bestLenght = 0;
 
-            for (int currIndex = 0; currIndex < lenght; currIndex++) 
+            for (int currIndex = 0; currIndex < length; currIndex++) 
             { 
                 sum += arr[currIndex];
 
@@ -51,14 +51,14 @@ namespace ProblemSolving.LeetCode
                 bestLeft[currIndex] = bestLenght;
             }
 
-            if (bestLeft[lenght - 1] == 0)
+            if (bestLeft[length - 1] == 0)
                 return -1;
 
             sum = 0;
-            lastCorrectIndexSum = lenght-1;
+            lastCorrectIndexSum = length-1;
             bestLenght = 0;
 
-            for (int currIndex = lenght-1; currIndex >= 0; currIndex--)
+            for (int currIndex = length-1; currIndex >= 0; currIndex--)
             {
                 sum += arr[currIndex];
 
@@ -91,7 +91,7 @@ namespace ProblemSolving.LeetCode
 
             int minSumOfLengths = int.MaxValue;
 
-            for (int index = 0; index < lenght-1; index++)
+            for (int index = 0; index < length-1; index++)
             {
                 if (bestLeft[index] > 0 && bestRight[index + 1] > 0)
                     minSumOfLengths = Math.Min(minSumOfLengths, bestRight[index + 1] + bestLeft[index]);

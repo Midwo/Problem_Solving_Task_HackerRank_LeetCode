@@ -13,8 +13,8 @@ namespace ProblemSolving.LeetCode
         {
             bool[] valueStatus = new bool[k+1];
             int countTrueValueStatus = 0;
-            int lenght = nums.Count;
-            int indexNums = lenght - 1;
+            int length = nums.Count;
+            int indexNums = length - 1;
             int currValue = 0;
 
             while(countTrueValueStatus != k)
@@ -27,7 +27,7 @@ namespace ProblemSolving.LeetCode
                 }
             }
 
-            return lenght - indexNums-1;
+            return length - indexNums-1;
         }
     }
 }

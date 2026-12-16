@@ -12,11 +12,11 @@ namespace ProblemSolving.LeetCode
         public int MinimumRightShifts(IList<int> nums)
         {
             bool shiftDetect = false;
-            int lenght = nums.Count;
+            int length = nums.Count;
             int lastValue = -1;
             int indexShift = -1;
 
-            for (int index = 0; index < lenght; index++) 
+            for (int index = 0; index < length; index++) 
             {
                 int currValue = nums[index];
                 if (lastValue > currValue)
@@ -28,12 +28,12 @@ namespace ProblemSolving.LeetCode
                 lastValue = currValue;
             }
 
-            if (shiftDetect && nums[0] < nums[lenght-1])
+            if (shiftDetect && nums[0] < nums[length-1])
             {
                 return -1;
             }
 
-            return shiftDetect == false ? 0 : lenght - indexShift;            
+            return shiftDetect == false ? 0 : length - indexShift;            
         }
     }
 }

@@ -30,12 +30,12 @@ namespace ProblemSolving.HackerRank
 
             ////Solution 2 (Old)
 
-            //long lenght = arr.Count;
+            //long length = arr.Count;
             //long total = arr.Sum();
             //long leftSum = 0;
             //long rightSum = total;
 
-            //for (int i = 0; i < lenght; i++)
+            //for (int i = 0; i < length; i++)
             //{
             //    rightSum -= arr[i];
             //    int leftIndex = (i == 0) ? 0 : i - 1;
