@@ -16903,6 +16903,16 @@ namespace ProblemSolving
 
             //Console.WriteLine(leetCodeAll.CountMajoritySubarrays(nums, target));
 
+            ////(3738.) Longest Non-Decreasing Subarray After Replacing at Most One Element (MEDIUM)
+            int[] nums = [8, -8];
+
+            LeetCode_3738 classLeetCode = new LeetCode_3738();
+            Console.WriteLine(classLeetCode.LongestSubarray(nums));
+
+            //OR
+
+            Console.WriteLine(classLeetCode.LongestSubarray(nums));
+
             ////(3740.) Minimum Distance Between Three Equal Elements I (EASY)
             //int[] nums = [1, 1, 2, 3, 2, 1, 2];
 
