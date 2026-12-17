@@ -16904,14 +16904,14 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.CountMajoritySubarrays(nums, target));
 
             ////(3738.) Longest Non-Decreasing Subarray After Replacing at Most One Element (MEDIUM)
-            int[] nums = [8, -8];
+            //int[] nums = [8, -8];
 
-            LeetCode_3738 classLeetCode = new LeetCode_3738();
-            Console.WriteLine(classLeetCode.LongestSubarray(nums));
+            //LeetCode_3738 classLeetCode = new LeetCode_3738();
+            //Console.WriteLine(classLeetCode.LongestSubarray(nums));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(classLeetCode.LongestSubarray(nums));
+            //Console.WriteLine(classLeetCode.LongestSubarray(nums));
 
             ////(3740.) Minimum Distance Between Three Equal Elements I (EASY)
             //int[] nums = [1, 1, 2, 3, 2, 1, 2];
@@ -17286,6 +17286,16 @@ namespace ProblemSolving
             ////OR
 
             //Console.WriteLine(leetCodeAll.CountCommas(n));
+
+            ////(3872.) Longest Arithmetic Sequence After Changing At Most One Element (MEDIUM)
+            int[] nums = [9, 7, 5, 10, 1];
+
+            LeetCode_3872 classLeetCode = new LeetCode_3872();
+            Console.WriteLine(classLeetCode.LongestArithmetic(nums));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.LongestArithmetic(nums));
 
             ////(3875.) Construct Uniform Parity Array I (EASY)
             //int[] nums1 = [2,3];
