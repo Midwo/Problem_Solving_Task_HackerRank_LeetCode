@@ -17288,14 +17288,14 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.CountCommas(n));
 
             ////(3872.) Longest Arithmetic Sequence After Changing At Most One Element (MEDIUM)
-            int[] nums = [9, 7, 5, 10, 1];
+            //int[] nums = [9, 7, 5, 10, 1];
 
-            LeetCode_3872 classLeetCode = new LeetCode_3872();
-            Console.WriteLine(classLeetCode.LongestArithmetic(nums));
+            //LeetCode_3872 classLeetCode = new LeetCode_3872();
+            //Console.WriteLine(classLeetCode.LongestArithmetic(nums));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.LongestArithmetic(nums));
+            //Console.WriteLine(leetCodeAll.LongestArithmetic(nums));
 
             ////(3875.) Construct Uniform Parity Array I (EASY)
             //int[] nums1 = [2,3];
@@ -17791,6 +17791,16 @@ namespace ProblemSolving
 
             //Console.WriteLine(leetCodeAll.FindMirrorException(nums));
 
+            ////(4134.) K - Step Array Simulation (EASY)
+            int[] nums = [3, 1, 2, 4, 2];
+            int k = 1;
+
+            LeetCode_4134 classLeetCode = new LeetCode_4134();
+            Console.WriteLine(string.Join(',',classLeetCode.SimulateArray(nums, k)));
+
+            //OR
+
+            Console.WriteLine(string.Join(',', leetCodeAll.SimulateArray(nums, k)));
 
 
 
