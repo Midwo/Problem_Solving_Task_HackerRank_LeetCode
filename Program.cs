@@ -7694,6 +7694,27 @@ namespace ProblemSolving
             //threadC.Join();
             //threadD.Join();
 
+            ////(1116.) Print Zero Even Odd (MEDIUM)
+            int n = 2;
+
+            LeetCode_1116.ZeroEvenOdd classLeetCode = new LeetCode_1116.ZeroEvenOdd(n);
+
+            Task t1 = Task.Run(() => classLeetCode.Odd(x => Console.Write(x)));
+            Task t2 = Task.Run(() => classLeetCode.Even(x => Console.Write(x)));
+            Task t3 = Task.Run(() => classLeetCode.Zero(x => Console.Write(x)));
+
+            Task.WaitAll(t1, t2, t3);
+
+            //OR
+
+            LeetCodeAll.ZeroEvenOdd leetCodeAllClass = new LeetCodeAll.ZeroEvenOdd(n);
+
+            Task t1ConsolidatedFile = Task.Run(() => leetCodeAllClass.Odd(x => Console.Write(x)));
+            Task t2ConsolidatedFile = Task.Run(() => leetCodeAllClass.Even(x => Console.Write(x)));
+            Task t3ConsolidatedFile = Task.Run(() => leetCodeAllClass.Zero(x => Console.Write(x)));
+
+            Task.WaitAll(t1ConsolidatedFile, t2ConsolidatedFile, t3ConsolidatedFile);
+
             ////(1122.) Relative Sort Array (EASY)
             //int[] arr1 = [2, 3, 1, 3, 2, 4, 6, 7, 9, 2, 19];
             //int[] arr2 = [2, 1, 4, 3, 9, 6];
@@ -17792,15 +17813,15 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.FindMirrorException(nums));
 
             ////(4134.) K - Step Array Simulation (EASY)
-            int[] nums = [3, 1, 2, 4, 2];
-            int k = 1;
+            //int[] nums = [3, 1, 2, 4, 2];
+            //int k = 1;
 
-            LeetCode_4134 classLeetCode = new LeetCode_4134();
-            Console.WriteLine(string.Join(',',classLeetCode.SimulateArray(nums, k)));
+            //LeetCode_4134 classLeetCode = new LeetCode_4134();
+            //Console.WriteLine(string.Join(',',classLeetCode.SimulateArray(nums, k)));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(string.Join(',', leetCodeAll.SimulateArray(nums, k)));
+            //Console.WriteLine(string.Join(',', leetCodeAll.SimulateArray(nums, k)));
 
 
 
