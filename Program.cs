@@ -7695,25 +7695,25 @@ namespace ProblemSolving
             //threadD.Join();
 
             ////(1116.) Print Zero Even Odd (MEDIUM)
-            int n = 2;
+            //int n = 2;
 
-            LeetCode_1116.ZeroEvenOdd classLeetCode = new LeetCode_1116.ZeroEvenOdd(n);
+            //LeetCode_1116.ZeroEvenOdd classLeetCode = new LeetCode_1116.ZeroEvenOdd(n);
 
-            Task t1 = Task.Run(() => classLeetCode.Odd(x => Console.Write(x)));
-            Task t2 = Task.Run(() => classLeetCode.Even(x => Console.Write(x)));
-            Task t3 = Task.Run(() => classLeetCode.Zero(x => Console.Write(x)));
+            //Task t1 = Task.Run(() => classLeetCode.Odd(x => Console.Write(x)));
+            //Task t2 = Task.Run(() => classLeetCode.Even(x => Console.Write(x)));
+            //Task t3 = Task.Run(() => classLeetCode.Zero(x => Console.Write(x)));
 
-            Task.WaitAll(t1, t2, t3);
+            //Task.WaitAll(t1, t2, t3);
 
-            //OR
+            ////OR
 
-            LeetCodeAll.ZeroEvenOdd leetCodeAllClass = new LeetCodeAll.ZeroEvenOdd(n);
+            //LeetCodeAll.ZeroEvenOdd leetCodeAllClass = new LeetCodeAll.ZeroEvenOdd(n);
 
-            Task t1ConsolidatedFile = Task.Run(() => leetCodeAllClass.Odd(x => Console.Write(x)));
-            Task t2ConsolidatedFile = Task.Run(() => leetCodeAllClass.Even(x => Console.Write(x)));
-            Task t3ConsolidatedFile = Task.Run(() => leetCodeAllClass.Zero(x => Console.Write(x)));
+            //Task t1ConsolidatedFile = Task.Run(() => leetCodeAllClass.Odd(x => Console.Write(x)));
+            //Task t2ConsolidatedFile = Task.Run(() => leetCodeAllClass.Even(x => Console.Write(x)));
+            //Task t3ConsolidatedFile = Task.Run(() => leetCodeAllClass.Zero(x => Console.Write(x)));
 
-            Task.WaitAll(t1ConsolidatedFile, t2ConsolidatedFile, t3ConsolidatedFile);
+            //Task.WaitAll(t1ConsolidatedFile, t2ConsolidatedFile, t3ConsolidatedFile);
 
             ////(1122.) Relative Sort Array (EASY)
             //int[] arr1 = [2, 3, 1, 3, 2, 4, 6, 7, 9, 2, 19];
@@ -12049,6 +12049,16 @@ namespace ProblemSolving
             ////OR
 
             //Console.WriteLine(leetCodeAll.CountPoints(rings));
+
+            ////(2104.) Sum of Subarray Ranges (MEDIUM)
+            int[] nums = [4, -2, -3, 4, 1];
+
+            LeetCode_2104 classLeetCode = new LeetCode_2104();
+            Console.WriteLine(classLeetCode.SubArrayRanges(nums));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.SubArrayRanges(nums));
 
             ////(2106.) Maximum Fruits Harvested After at Most K Steps (HARD)
             //int[][] fruits = [[2, 8], [6, 3], [8, 6]];
