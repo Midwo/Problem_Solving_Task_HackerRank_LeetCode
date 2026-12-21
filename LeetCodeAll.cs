@@ -39754,8 +39754,17 @@ namespace ProblemSolving
                 _semaphoreH.Release();
             }
         }
-
-
+        public int LongestGoodSubsequence(int[] nums)
+        {
+            if (nums.Length % 2 == 0)
+            {
+                return nums.Length / 2 + 1;
+            }
+            else
+            {
+                return nums.Length / 2;
+            }
+        }
 
 
 

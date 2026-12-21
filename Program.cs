@@ -7716,27 +7716,27 @@ namespace ProblemSolving
             //Task.WaitAll(t1ConsolidatedFile, t2ConsolidatedFile, t3ConsolidatedFile);
 
             ////(1117.) Building H2O (MEDIUM)
-            LeetCode_1117.H2O classLeetCode = new LeetCode_1117.H2O();
+            //LeetCode_1117.H2O classLeetCode = new LeetCode_1117.H2O();
 
-            Task t1 = Task.Run(() => classLeetCode.Oxygen( ()=> Console.Write("O")));
-            Task t6 = Task.Run(() => classLeetCode.Oxygen(() => Console.Write("O")));
-            Task t2 = Task.Run(() => classLeetCode.Hydrogen(() => Console.Write("H")));
-            Task t3 = Task.Run(() => classLeetCode.Hydrogen(() => Console.Write("H")));
-            Task t4 = Task.Run(() => classLeetCode.Hydrogen(() => Console.Write("H")));
-            Task t5 = Task.Run(() => classLeetCode.Hydrogen(() => Console.Write("H")));
+            //Task t1 = Task.Run(() => classLeetCode.Oxygen( ()=> Console.Write("O")));
+            //Task t6 = Task.Run(() => classLeetCode.Oxygen(() => Console.Write("O")));
+            //Task t2 = Task.Run(() => classLeetCode.Hydrogen(() => Console.Write("H")));
+            //Task t3 = Task.Run(() => classLeetCode.Hydrogen(() => Console.Write("H")));
+            //Task t4 = Task.Run(() => classLeetCode.Hydrogen(() => Console.Write("H")));
+            //Task t5 = Task.Run(() => classLeetCode.Hydrogen(() => Console.Write("H")));
 
-            Task.WaitAll(t1, t2, t3, t4, t5, t6);
+            //Task.WaitAll(t1, t2, t3, t4, t5, t6);
 
-            //OR
+            ////OR
 
-            LeetCodeAll.H2O leetCodeAllClass = new LeetCodeAll.H2O();
+            //LeetCodeAll.H2O leetCodeAllClass = new LeetCodeAll.H2O();
 
-            Task t1ConsolidatedFile = Task.Run(() => leetCodeAllClass.Oxygen(() => Console.Write("O")));
-            Task t6ConsolidatedFile = Task.Run(() => leetCodeAllClass.Oxygen(() => Console.Write("O")));
-            Task t2ConsolidatedFile = Task.Run(() => leetCodeAllClass.Hydrogen(() => Console.Write("H")));
-            Task t3ConsolidatedFile = Task.Run(() => leetCodeAllClass.Hydrogen(() => Console.Write("H")));
-            Task t4ConsolidatedFile = Task.Run(() => leetCodeAllClass.Hydrogen(() => Console.Write("H")));
-            Task t5ConsolidatedFile = Task.Run(() => leetCodeAllClass.Hydrogen(() => Console.Write("H")));
+            //Task t1ConsolidatedFile = Task.Run(() => leetCodeAllClass.Oxygen(() => Console.Write("O")));
+            //Task t6ConsolidatedFile = Task.Run(() => leetCodeAllClass.Oxygen(() => Console.Write("O")));
+            //Task t2ConsolidatedFile = Task.Run(() => leetCodeAllClass.Hydrogen(() => Console.Write("H")));
+            //Task t3ConsolidatedFile = Task.Run(() => leetCodeAllClass.Hydrogen(() => Console.Write("H")));
+            //Task t4ConsolidatedFile = Task.Run(() => leetCodeAllClass.Hydrogen(() => Console.Write("H")));
+            //Task t5ConsolidatedFile = Task.Run(() => leetCodeAllClass.Hydrogen(() => Console.Write("H")));
 
             ////(1122.) Relative Sort Array (EASY)
             //int[] arr1 = [2, 3, 1, 3, 2, 4, 6, 7, 9, 2, 19];
@@ -17856,9 +17856,15 @@ namespace ProblemSolving
 
             //Console.WriteLine(string.Join(',', leetCodeAll.SimulateArray(nums, k)));
 
+            ////(4139.) Longest Subsequence With Prime Differences I (EASY)
+            int[] nums = [12, 5, 10, 13, 15, 6];
 
+            LeetCode_4139 classLeetCode = new LeetCode_4139();
+            Console.WriteLine(classLeetCode.LongestGoodSubsequence(nums));
 
+            //OR
 
+            Console.WriteLine(leetCodeAll.LongestGoodSubsequence(nums));
 
 
 
