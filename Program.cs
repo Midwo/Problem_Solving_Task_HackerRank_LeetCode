@@ -7715,6 +7715,29 @@ namespace ProblemSolving
 
             //Task.WaitAll(t1ConsolidatedFile, t2ConsolidatedFile, t3ConsolidatedFile);
 
+            ////(1117.) Building H2O (MEDIUM)
+            LeetCode_1117.H2O classLeetCode = new LeetCode_1117.H2O();
+
+            Task t1 = Task.Run(() => classLeetCode.Oxygen( ()=> Console.Write("O")));
+            Task t6 = Task.Run(() => classLeetCode.Oxygen(() => Console.Write("O")));
+            Task t2 = Task.Run(() => classLeetCode.Hydrogen(() => Console.Write("H")));
+            Task t3 = Task.Run(() => classLeetCode.Hydrogen(() => Console.Write("H")));
+            Task t4 = Task.Run(() => classLeetCode.Hydrogen(() => Console.Write("H")));
+            Task t5 = Task.Run(() => classLeetCode.Hydrogen(() => Console.Write("H")));
+
+            Task.WaitAll(t1, t2, t3, t4, t5, t6);
+
+            //OR
+
+            LeetCodeAll.H2O leetCodeAllClass = new LeetCodeAll.H2O();
+
+            Task t1ConsolidatedFile = Task.Run(() => leetCodeAllClass.Oxygen(() => Console.Write("O")));
+            Task t6ConsolidatedFile = Task.Run(() => leetCodeAllClass.Oxygen(() => Console.Write("O")));
+            Task t2ConsolidatedFile = Task.Run(() => leetCodeAllClass.Hydrogen(() => Console.Write("H")));
+            Task t3ConsolidatedFile = Task.Run(() => leetCodeAllClass.Hydrogen(() => Console.Write("H")));
+            Task t4ConsolidatedFile = Task.Run(() => leetCodeAllClass.Hydrogen(() => Console.Write("H")));
+            Task t5ConsolidatedFile = Task.Run(() => leetCodeAllClass.Hydrogen(() => Console.Write("H")));
+
             ////(1122.) Relative Sort Array (EASY)
             //int[] arr1 = [2, 3, 1, 3, 2, 4, 6, 7, 9, 2, 19];
             //int[] arr2 = [2, 1, 4, 3, 9, 6];
@@ -12051,14 +12074,14 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.CountPoints(rings));
 
             ////(2104.) Sum of Subarray Ranges (MEDIUM)
-            int[] nums = [4, -2, -3, 4, 1];
+            //int[] nums = [4, -2, -3, 4, 1];
 
-            LeetCode_2104 classLeetCode = new LeetCode_2104();
-            Console.WriteLine(classLeetCode.SubArrayRanges(nums));
+            //LeetCode_2104 classLeetCode = new LeetCode_2104();
+            //Console.WriteLine(classLeetCode.SubArrayRanges(nums));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.SubArrayRanges(nums));
+            //Console.WriteLine(leetCodeAll.SubArrayRanges(nums));
 
             ////(2106.) Maximum Fruits Harvested After at Most K Steps (HARD)
             //int[][] fruits = [[2, 8], [6, 3], [8, 6]];
