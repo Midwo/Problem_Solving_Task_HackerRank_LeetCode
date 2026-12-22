@@ -17866,17 +17866,27 @@ namespace ProblemSolving
 
             //Console.WriteLine(leetCodeAll.LongestGoodSubsequence(nums));
 
-            ////(4148.) Total Character Score (EASY)
-            string word = "leetcode";
-            string chars = "etc"; 
-            int[] limits = new int[] { 2, 1, 2 };
+            ////(4144.) Sum of Subarray Extremum Ratios I (EASY)
+            int[] nums = new int[] { 1, 3, 2 };
 
-            LeetCode_4148 classLeetCode = new LeetCode_4148();
-            Console.WriteLine(classLeetCode.CalculateScore(word, chars, limits));
+            LeetCode_4144 classLeetCode = new LeetCode_4144();
+            Console.WriteLine(classLeetCode.ExtremumRatioSum(nums));
 
             //OR
 
-            Console.WriteLine(leetCodeAll.CalculateScore(word, chars, limits));
+            Console.WriteLine(leetCodeAll.ExtremumRatioSum(nums));
+
+            ////(4148.) Total Character Score (EASY)
+            //string word = "leetcode";
+            //string chars = "etc"; 
+            //int[] limits = new int[] { 2, 1, 2 };
+
+            //LeetCode_4148 classLeetCode = new LeetCode_4148();
+            //Console.WriteLine(classLeetCode.CalculateScore(word, chars, limits));
+
+            ////OR
+
+            //Console.WriteLine(leetCodeAll.CalculateScore(word, chars, limits));
 
 
 

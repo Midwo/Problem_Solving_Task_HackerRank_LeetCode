@@ -39783,8 +39783,28 @@ namespace ProblemSolving
 
             return score;
         }
+        public double ExtremumRatioSum(int[] nums)
+        {
+            double result = nums.Length;
 
+            for (int indexStart = 0; indexStart < nums.Length - 1; indexStart++)
+            {
+                double min = nums[indexStart];
+                double max = min;
 
+                for (int nextIndex = indexStart + 1; nextIndex < nums.Length; nextIndex++)
+                {
+                    double currValue = nums[nextIndex];
+
+                    min = min > currValue ? currValue : min;
+                    max = max < currValue ? currValue : max;
+
+                    result += max / min;
+                }
+            }
+
+            return result;
+        }
 
 
 
