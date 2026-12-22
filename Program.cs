@@ -17857,16 +17857,26 @@ namespace ProblemSolving
             //Console.WriteLine(string.Join(',', leetCodeAll.SimulateArray(nums, k)));
 
             ////(4139.) Longest Subsequence With Prime Differences I (EASY)
-            int[] nums = [12, 5, 10, 13, 15, 6];
+            //int[] nums = [12, 5, 10, 13, 15, 6];
 
-            LeetCode_4139 classLeetCode = new LeetCode_4139();
-            Console.WriteLine(classLeetCode.LongestGoodSubsequence(nums));
+            //LeetCode_4139 classLeetCode = new LeetCode_4139();
+            //Console.WriteLine(classLeetCode.LongestGoodSubsequence(nums));
+
+            ////OR
+
+            //Console.WriteLine(leetCodeAll.LongestGoodSubsequence(nums));
+
+            ////(4148.) Total Character Score (EASY)
+            string word = "leetcode";
+            string chars = "etc"; 
+            int[] limits = new int[] { 2, 1, 2 };
+
+            LeetCode_4148 classLeetCode = new LeetCode_4148();
+            Console.WriteLine(classLeetCode.CalculateScore(word, chars, limits));
 
             //OR
 
-            Console.WriteLine(leetCodeAll.LongestGoodSubsequence(nums));
-
-
+            Console.WriteLine(leetCodeAll.CalculateScore(word, chars, limits));
 
 
 
