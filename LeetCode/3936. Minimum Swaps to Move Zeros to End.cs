@@ -38,7 +38,6 @@ namespace ProblemSolving.LeetCode
                 {
                     searchZero = true;
                 }
-
             }
 
             return countSwap;

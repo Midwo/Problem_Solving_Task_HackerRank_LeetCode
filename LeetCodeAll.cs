@@ -39884,12 +39884,10 @@ namespace ProblemSolving
                 {
                     searchZero = true;
                 }
-
             }
 
             return countSwap;
         }
-
 
 
 
