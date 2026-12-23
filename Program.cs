@@ -9912,15 +9912,15 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.ContainsCycle(grid));
 
             ////(1560.) Most Visited Sector in a Circular Track (EASY)
-            int n = 4;
-            int[] rounds = new int[] { 1, 3, 1, 2 };
+            //int n = 4;
+            //int[] rounds = new int[] { 1, 3, 1, 2 };
 
-            LeetCode_1560 classLeetCode = new LeetCode_1560();
-            Console.WriteLine(string.Join(',', classLeetCode.MostVisited(n, rounds)));
+            //LeetCode_1560 classLeetCode = new LeetCode_1560();
+            //Console.WriteLine(string.Join(',', classLeetCode.MostVisited(n, rounds)));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(string.Join(',', leetCodeAll.MostVisited(n, rounds)));
+            //Console.WriteLine(string.Join(',', leetCodeAll.MostVisited(n, rounds)));
 
             ////(1561.) Maximum Number of Coins You Can Get (MEDIUM)
             //int[] piles = [2, 4, 1, 2, 7, 8];
@@ -17494,6 +17494,16 @@ namespace ProblemSolving
             ////OR
 
             //Console.WriteLine(leetCodeAll.IsAdjacentDiffAtMostTwo(s));
+
+            ////(3936.) Minimum Swaps to Move Zeros to End (EASY)
+            int[] nums = new int[] { 0, 1, 0, 3, 12 };
+
+            LeetCode_3936 classLeetCode = new LeetCode_3936();
+            Console.WriteLine(classLeetCode.MinimumSwaps(nums));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.MinimumSwaps(nums));
 
             ////(3940.) Limit Occurrences in Sorted Array (EASY)
             //int[] nums = [1,1,1,2,2,3];
