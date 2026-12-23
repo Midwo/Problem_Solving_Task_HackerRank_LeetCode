@@ -9911,6 +9911,16 @@ namespace ProblemSolving
 
             //Console.WriteLine(leetCodeAll.ContainsCycle(grid));
 
+            ////(1560.) Most Visited Sector in a Circular Track (EASY)
+            int n = 4;
+            int[] rounds = new int[] { 1, 3, 1, 2 };
+
+            LeetCode_1560 classLeetCode = new LeetCode_1560();
+            Console.WriteLine(string.Join(',', classLeetCode.MostVisited(n, rounds)));
+
+            //OR
+
+            Console.WriteLine(string.Join(',', leetCodeAll.MostVisited(n, rounds)));
 
             ////(1561.) Maximum Number of Coins You Can Get (MEDIUM)
             //int[] piles = [2, 4, 1, 2, 7, 8];
@@ -17867,14 +17877,14 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.LongestGoodSubsequence(nums));
 
             ////(4144.) Sum of Subarray Extremum Ratios I (EASY)
-            int[] nums = new int[] { 1, 3, 2 };
+            //int[] nums = new int[] { 1, 3, 2 };
 
-            LeetCode_4144 classLeetCode = new LeetCode_4144();
-            Console.WriteLine(classLeetCode.ExtremumRatioSum(nums));
+            //LeetCode_4144 classLeetCode = new LeetCode_4144();
+            //Console.WriteLine(classLeetCode.ExtremumRatioSum(nums));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.ExtremumRatioSum(nums));
+            //Console.WriteLine(leetCodeAll.ExtremumRatioSum(nums));
 
             ////(4148.) Total Character Score (EASY)
             //string word = "leetcode";
