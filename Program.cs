@@ -4683,6 +4683,16 @@ namespace ProblemSolving
             //Console.WriteLine(numArrayLeetCodeAll.SumRange(2, 5));
             //Console.WriteLine(numArrayLeetCodeAll.SumRange(0, 5));
 
+            ////(319.) Bulb Switcher (MEDIUM)
+            int n = 3;
+
+            LeetCode_319 classLeetCode = new LeetCode_319();
+            Console.WriteLine(classLeetCode.BulbSwitch(n));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.BulbSwitch(n));
+
             ////(322.) Coin Change (MEDIUM)
             //int[] coins = [1, 2, 5];
             //int amount = 11;
@@ -17496,14 +17506,14 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.IsAdjacentDiffAtMostTwo(s));
 
             ////(3936.) Minimum Swaps to Move Zeros to End (EASY)
-            int[] nums = new int[] { 0, 1, 0, 3, 12 };
+            //int[] nums = new int[] { 0, 1, 0, 3, 12 };
 
-            LeetCode_3936 classLeetCode = new LeetCode_3936();
-            Console.WriteLine(classLeetCode.MinimumSwaps(nums));
+            //LeetCode_3936 classLeetCode = new LeetCode_3936();
+            //Console.WriteLine(classLeetCode.MinimumSwaps(nums));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.MinimumSwaps(nums));
+            //Console.WriteLine(leetCodeAll.MinimumSwaps(nums));
 
             ////(3940.) Limit Occurrences in Sorted Array (EASY)
             //int[] nums = [1,1,1,2,2,3];
