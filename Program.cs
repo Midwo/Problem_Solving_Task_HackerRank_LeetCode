@@ -4684,14 +4684,14 @@ namespace ProblemSolving
             //Console.WriteLine(numArrayLeetCodeAll.SumRange(0, 5));
 
             ////(319.) Bulb Switcher (MEDIUM)
-            int n = 3;
+            //int n = 3;
 
-            LeetCode_319 classLeetCode = new LeetCode_319();
-            Console.WriteLine(classLeetCode.BulbSwitch(n));
+            //LeetCode_319 classLeetCode = new LeetCode_319();
+            //Console.WriteLine(classLeetCode.BulbSwitch(n));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.BulbSwitch(n));
+            //Console.WriteLine(leetCodeAll.BulbSwitch(n));
 
             ////(322.) Coin Change (MEDIUM)
             //int[] coins = [1, 2, 5];
@@ -13367,6 +13367,16 @@ namespace ProblemSolving
             ////OR
 
             //Console.WriteLine(leetCodeAll.LongestSubarray(nums));
+
+            ////(2423.) Remove Letter To Equalize Frequency (EASY)
+            string word = "ceeeec";
+
+            LeetCode_2423 classLeetCode = new LeetCode_2423();
+            Console.WriteLine(classLeetCode.EqualFrequency(word));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.EqualFrequency(word));
 
             ////(2427.) Number of Common Factors (EASY)
             //int a = 25;
