@@ -13369,14 +13369,14 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.LongestSubarray(nums));
 
             ////(2423.) Remove Letter To Equalize Frequency (EASY)
-            string word = "ceeeec";
+            //string word = "ceeeec";
 
-            LeetCode_2423 classLeetCode = new LeetCode_2423();
-            Console.WriteLine(classLeetCode.EqualFrequency(word));
+            //LeetCode_2423 classLeetCode = new LeetCode_2423();
+            //Console.WriteLine(classLeetCode.EqualFrequency(word));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.EqualFrequency(word));
+            //Console.WriteLine(leetCodeAll.EqualFrequency(word));
 
             ////(2427.) Number of Common Factors (EASY)
             //int a = 25;
@@ -13419,6 +13419,16 @@ namespace ProblemSolving
             ////OR
 
             //Console.WriteLine(string.Join(',', leetCodeAll.FindArray(pref)));
+
+            ////(2437.) Number of Valid Clock Times (EASY)
+            string time = "2?:??";
+
+            LeetCode_2437 classLeetCode = new LeetCode_2437();
+            Console.WriteLine(classLeetCode.CountTime(time));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.CountTime(time));
 
             ////(2438.) Range Product Queries of Powers (MEDIUM)
             //int n = 15;
