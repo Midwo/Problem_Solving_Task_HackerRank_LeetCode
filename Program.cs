@@ -13421,14 +13421,14 @@ namespace ProblemSolving
             //Console.WriteLine(string.Join(',', leetCodeAll.FindArray(pref)));
 
             ////(2437.) Number of Valid Clock Times (EASY)
-            string time = "2?:??";
+            //string time = "2?:??";
 
-            LeetCode_2437 classLeetCode = new LeetCode_2437();
-            Console.WriteLine(classLeetCode.CountTime(time));
+            //LeetCode_2437 classLeetCode = new LeetCode_2437();
+            //Console.WriteLine(classLeetCode.CountTime(time));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.CountTime(time));
+            //Console.WriteLine(leetCodeAll.CountTime(time));
 
             ////(2438.) Range Product Queries of Powers (MEDIUM)
             //int n = 15;
@@ -17484,6 +17484,16 @@ namespace ProblemSolving
             ////OR
 
             //Console.WriteLine(leetCodeAll.ValidDigit(n, x));
+
+            ////(3912.) Valid Elements in an Array (EASY)
+            int[] nums = [1, 2, 4, 2, 3, 2];
+
+            LeetCode_3912 classLeetCode = new LeetCode_3912();
+            Console.WriteLine(string.Join(',', classLeetCode.FindValidElements(nums)));
+
+            //OR
+
+            Console.WriteLine(string.Join(',', leetCodeAll.FindValidElements(nums)));
 
             ////(3917.) Count Indices With Opposite Parity (EASY)
             //int[] nums = [1,2,3,4];
