@@ -17486,14 +17486,14 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.ValidDigit(n, x));
 
             ////(3912.) Valid Elements in an Array (EASY)
-            int[] nums = [1, 2, 4, 2, 3, 2];
+            //int[] nums = [1, 2, 4, 2, 3, 2];
 
-            LeetCode_3912 classLeetCode = new LeetCode_3912();
-            Console.WriteLine(string.Join(',', classLeetCode.FindValidElements(nums)));
+            //LeetCode_3912 classLeetCode = new LeetCode_3912();
+            //Console.WriteLine(string.Join(',', classLeetCode.FindValidElements(nums)));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(string.Join(',', leetCodeAll.FindValidElements(nums)));
+            //Console.WriteLine(string.Join(',', leetCodeAll.FindValidElements(nums)));
 
             ////(3917.) Count Indices With Opposite Parity (EASY)
             //int[] nums = [1,2,3,4];
@@ -17614,6 +17614,17 @@ namespace ProblemSolving
             //{
             //    Console.WriteLine(string.Join(',', lineResult));
             //}
+
+            ////(3964.) Minimum Lights to Illuminate a Road (MEDIUM)
+            int[] lights = [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0];
+
+            LeetCode_3964 classLeetCode = new LeetCode_3964();
+
+            Console.WriteLine(classLeetCode.MinLights(lights));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.MinLights(lights));
 
             ////(3978.) Unique Middle Element (EASY)
             //int[] nums = [1,2,2];
