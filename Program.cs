@@ -10311,6 +10311,17 @@ namespace ProblemSolving
             ////OR
             //LeetCode_1667 classLeetCode = new LeetCode_1667();
 
+            ////(1668.) Maximum Repeating Substring (EASY)
+            string sequence = "ababc";
+            string word = "ab";
+
+            LeetCode_1668 classLeetCode = new LeetCode_1668();
+            Console.WriteLine(classLeetCode.MaxRepeating(sequence, word));
+
+            //OR
+
+            Console.WriteLine(classLeetCode.MaxRepeating(sequence, word));
+
             ////(1669.) Merge In Between Linked Lists (MEDIUM)
             //ListNode listNode1 = new ListNode(10);
             //listNode1.next = new ListNode(1);
@@ -17616,15 +17627,15 @@ namespace ProblemSolving
             //}
 
             ////(3964.) Minimum Lights to Illuminate a Road (MEDIUM)
-            int[] lights = [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0];
+            //int[] lights = [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0];
 
-            LeetCode_3964 classLeetCode = new LeetCode_3964();
+            //LeetCode_3964 classLeetCode = new LeetCode_3964();
 
-            Console.WriteLine(classLeetCode.MinLights(lights));
+            //Console.WriteLine(classLeetCode.MinLights(lights));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.MinLights(lights));
+            //Console.WriteLine(leetCodeAll.MinLights(lights));
 
             ////(3978.) Unique Middle Element (EASY)
             //int[] nums = [1,2,2];
