@@ -13996,17 +13996,17 @@ namespace ProblemSolving
             //Console.WriteLine(string.Join(',', leetCodeAll.EvenOddBit(n)));
 
             ////(2600.) K Items With the Maximum Sum (EASY)
-            int numOnes = 3;
-            int numZeros = 2;
-            int numNegOnes = 0;
-            int k = 4;
+            //int numOnes = 3;
+            //int numZeros = 2;
+            //int numNegOnes = 0;
+            //int k = 4;
 
-            LeetCode_2600 classLeetCode = new LeetCode_2600();
-            Console.WriteLine(classLeetCode.KItemsWithMaximumSum(numOnes, numZeros, numNegOnes, k));
+            //LeetCode_2600 classLeetCode = new LeetCode_2600();
+            //Console.WriteLine(classLeetCode.KItemsWithMaximumSum(numOnes, numZeros, numNegOnes, k));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.KItemsWithMaximumSum(numOnes, numZeros, numNegOnes, k));
+            //Console.WriteLine(leetCodeAll.KItemsWithMaximumSum(numOnes, numZeros, numNegOnes, k));
 
             ////(2605.) Form Smallest Number From Two Digit Arrays (EASY)
             //int[] nums1 = [4, 1, 3];
@@ -17983,7 +17983,15 @@ namespace ProblemSolving
 
             //Console.WriteLine(leetCodeAll.CalculateScore(word, chars, limits));
 
+            ////(4153.) Maximum Reachable Level (EASY)
+            int x = 90, fastRate = 87, slowRate = 88, t = 970;
 
+            LeetCode_4153 classLeetCode = new LeetCode_4153();
+            Console.WriteLine(classLeetCode.MaxLevel(x, fastRate, slowRate, t));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.MaxLevel(x, fastRate, slowRate, t));
 
 
 
