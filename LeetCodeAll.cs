@@ -40187,8 +40187,23 @@ namespace ProblemSolving
 
             return maxCount;
         }
+        public int KItemsWithMaximumSum(int numOnes, int numZeros, int numNegOnes, int k)
+        {
+            int sum = 0;
 
+            int min = Math.Min(k, numOnes);
+            k -= min;
+            sum += min;
 
+            min = Math.Min(k, numZeros);
+            k -= min;
+
+            min = Math.Min(k, numNegOnes);
+            k -= min;
+            sum -= min;
+
+            return sum;
+        }
 
 
 

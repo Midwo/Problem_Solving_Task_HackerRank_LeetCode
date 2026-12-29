@@ -10312,15 +10312,15 @@ namespace ProblemSolving
             //LeetCode_1667 classLeetCode = new LeetCode_1667();
 
             ////(1668.) Maximum Repeating Substring (EASY)
-            string sequence = "ababc";
-            string word = "ab";
+            //string sequence = "ababc";
+            //string word = "ab";
 
-            LeetCode_1668 classLeetCode = new LeetCode_1668();
-            Console.WriteLine(classLeetCode.MaxRepeating(sequence, word));
+            //LeetCode_1668 classLeetCode = new LeetCode_1668();
+            //Console.WriteLine(classLeetCode.MaxRepeating(sequence, word));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(classLeetCode.MaxRepeating(sequence, word));
+            //Console.WriteLine(classLeetCode.MaxRepeating(sequence, word));
 
             ////(1669.) Merge In Between Linked Lists (MEDIUM)
             //ListNode listNode1 = new ListNode(10);
@@ -11927,6 +11927,58 @@ namespace ProblemSolving
             ////OR
 
             //Console.WriteLine(leetCodeAll.CheckAlmostEquivalent(word1, word2));
+
+            ////(2069.) Walking Robot Simulation II (MEDIUM)
+
+            //LeetCode_2069.Robot robot = new LeetCode_2069.Robot(6,3);
+
+            //robot = new LeetCode_2069.Robot(8, 2);
+            //robot.Step(17);
+            //Console.WriteLine(string.Join(',', robot.GetPos()));
+            //Console.WriteLine(robot.GetDir());
+            //robot.Step(21);
+            //Console.WriteLine(string.Join(',', robot.GetPos()));
+            //Console.WriteLine(robot.GetDir());
+            //robot.Step(22);
+            //robot.Step(34);
+            //Console.WriteLine(string.Join(',', robot.GetPos()));
+            //Console.WriteLine(robot.GetDir());
+            //robot.Step(1);
+            //robot.Step(46);
+            //robot.Step(35);
+            //Console.WriteLine(string.Join(',', robot.GetPos()));
+            //Console.WriteLine(robot.GetDir());
+            //robot.Step(44);
+            //robot.Step(14);
+            //robot.Step(31);
+            //Console.WriteLine(string.Join(',', robot.GetPos()));
+            //Console.WriteLine(robot.GetDir());
+            //robot.Step(50);
+
+            ////OR
+
+            //LeetCodeAll.RobotTAsk2069 robot1 = new LeetCodeAll.RobotTAsk2069(8, 2);
+            //robot1.Step(17);
+            //Console.WriteLine(string.Join(',', robot1.GetPos()));
+            //Console.WriteLine(robot1.GetDir());
+            //robot1.Step(21);
+            //Console.WriteLine(string.Join(',', robot1.GetPos()));
+            //Console.WriteLine(robot1.GetDir());
+            //robot1.Step(22);
+            //robot1.Step(34);
+            //Console.WriteLine(string.Join(',', robot1.GetPos()));
+            //Console.WriteLine(robot1.GetDir());
+            //robot1.Step(1);
+            //robot1.Step(46);
+            //robot1.Step(35);
+            //Console.WriteLine(string.Join(',', robot1.GetPos()));
+            //Console.WriteLine(robot1.GetDir());
+            //robot1.Step(44);
+            //robot1.Step(14);
+            //robot1.Step(31);
+            //Console.WriteLine(string.Join(',', robot1.GetPos()));
+            //Console.WriteLine(robot1.GetDir());
+            //robot1.Step(50);
 
             ////(2073.) Time Needed to Buy Tickets (EASY)
             //int[] tickets = [2,3,2];
@@ -13943,6 +13995,19 @@ namespace ProblemSolving
 
             //Console.WriteLine(string.Join(',', leetCodeAll.EvenOddBit(n)));
 
+            ////(2600.) K Items With the Maximum Sum (EASY)
+            int numOnes = 3;
+            int numZeros = 2;
+            int numNegOnes = 0;
+            int k = 4;
+
+            LeetCode_2600 classLeetCode = new LeetCode_2600();
+            Console.WriteLine(classLeetCode.KItemsWithMaximumSum(numOnes, numZeros, numNegOnes, k));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.KItemsWithMaximumSum(numOnes, numZeros, numNegOnes, k));
+
             ////(2605.) Form Smallest Number From Two Digit Arrays (EASY)
             //int[] nums1 = [4, 1, 3];
             //int[] nums2 = [5, 7];
@@ -14109,58 +14174,6 @@ namespace ProblemSolving
             ////OR
 
             //Console.WriteLine(leetCodeAll.IsWinner(player1, player2));
-
-            ////(2069.) Walking Robot Simulation II (MEDIUM)
-
-            //LeetCode_2069.Robot robot = new LeetCode_2069.Robot(6,3);
-
-            //robot = new LeetCode_2069.Robot(8, 2);
-            //robot.Step(17);
-            //Console.WriteLine(string.Join(',', robot.GetPos()));
-            //Console.WriteLine(robot.GetDir());
-            //robot.Step(21);
-            //Console.WriteLine(string.Join(',', robot.GetPos()));
-            //Console.WriteLine(robot.GetDir());
-            //robot.Step(22);
-            //robot.Step(34);
-            //Console.WriteLine(string.Join(',', robot.GetPos()));
-            //Console.WriteLine(robot.GetDir());
-            //robot.Step(1);
-            //robot.Step(46);
-            //robot.Step(35);
-            //Console.WriteLine(string.Join(',', robot.GetPos()));
-            //Console.WriteLine(robot.GetDir());
-            //robot.Step(44);
-            //robot.Step(14);
-            //robot.Step(31);
-            //Console.WriteLine(string.Join(',', robot.GetPos()));
-            //Console.WriteLine(robot.GetDir());
-            //robot.Step(50);
-
-            ////OR
-
-            //LeetCodeAll.RobotTAsk2069 robot1 = new LeetCodeAll.RobotTAsk2069(8, 2);
-            //robot1.Step(17);
-            //Console.WriteLine(string.Join(',', robot1.GetPos()));
-            //Console.WriteLine(robot1.GetDir());
-            //robot1.Step(21);
-            //Console.WriteLine(string.Join(',', robot1.GetPos()));
-            //Console.WriteLine(robot1.GetDir());
-            //robot1.Step(22);
-            //robot1.Step(34);
-            //Console.WriteLine(string.Join(',', robot1.GetPos()));
-            //Console.WriteLine(robot1.GetDir());
-            //robot1.Step(1);
-            //robot1.Step(46);
-            //robot1.Step(35);
-            //Console.WriteLine(string.Join(',', robot1.GetPos()));
-            //Console.WriteLine(robot1.GetDir());
-            //robot1.Step(44);
-            //robot1.Step(14);
-            //robot1.Step(31);
-            //Console.WriteLine(string.Join(',', robot1.GetPos()));
-            //Console.WriteLine(robot1.GetDir());
-            //robot1.Step(50);
 
             ////(2670.) Find the Distinct Difference Array (EASY)
             //int[] nums = [1, 2, 3, 4, 5];
