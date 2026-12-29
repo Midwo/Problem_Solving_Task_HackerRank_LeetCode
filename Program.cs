@@ -14913,6 +14913,16 @@ namespace ProblemSolving
             //    Console.WriteLine(string.Join(',', num));
             //}
 
+            ////(2970.) Count the Number of Incremovable Subarrays I (EASY)
+            int[] nums = new int[] { 6, 5, 7, 8 };
+
+            LeetCode_2970 classLeetCode = new LeetCode_2970();
+            Console.WriteLine(classLeetCode.IncremovableSubarrayCount(nums));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.IncremovableSubarrayCount(nums));
+
             ////(2974.) Minimum Number Game (EASY)
             //int[] nums = [5, 4, 2, 3];
 
@@ -17984,14 +17994,60 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.CalculateScore(word, chars, limits));
 
             ////(4153.) Maximum Reachable Level (EASY)
-            int x = 90, fastRate = 87, slowRate = 88, t = 970;
+            //int x = 90, fastRate = 87, slowRate = 88, t = 970;
 
-            LeetCode_4153 classLeetCode = new LeetCode_4153();
-            Console.WriteLine(classLeetCode.MaxLevel(x, fastRate, slowRate, t));
+            //LeetCode_4153 classLeetCode = new LeetCode_4153();
+            //Console.WriteLine(classLeetCode.MaxLevel(x, fastRate, slowRate, t));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.MaxLevel(x, fastRate, slowRate, t));
+            //Console.WriteLine(leetCodeAll.MaxLevel(x, fastRate, slowRate, t));
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
