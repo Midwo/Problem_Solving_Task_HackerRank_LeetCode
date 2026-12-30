@@ -3511,6 +3511,23 @@ namespace ProblemSolving
             //    leetCodeAll.AddBinary("100110000000000000000000000000000000000000000000000000", 
             //                          "111111101010101101010101010101010101010101010111111111"));
 
+            ////(68.) Text Justification (HARD)
+            string[] words = ["What", "must", "be", "acknowledgment", "shall", "be"];
+            int maxWidth = 16;
+
+            LeetCode_68 classLeetCode = new LeetCode_68();
+            foreach(var item in classLeetCode.FullJustify(words, maxWidth))
+            {
+                Console.WriteLine(item);
+            }
+
+            //OR
+
+            foreach (var item in leetCodeAll.FullJustify(words, maxWidth))
+            {
+                Console.WriteLine(item);
+            }
+
             ////(69.) Sqrt(x) (EASY)
             //Console.WriteLine(leetCodeAll.MySqrt(22));
 
@@ -17838,15 +17855,15 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.CountIntersectingIntervals(intervals));
 
             ////(4061.) Minimum Queen Moves to Reach Target (EASY)
-            int[] source = [8,1];
-            int[] target = [1,8];
+            //int[] source = [8,1];
+            //int[] target = [1,8];
 
-            LeetCode_4061 classLeetCode = new LeetCode_4061();
-            Console.WriteLine(classLeetCode.MinQueenMoves(source, target));
+            //LeetCode_4061 classLeetCode = new LeetCode_4061();
+            //Console.WriteLine(classLeetCode.MinQueenMoves(source, target));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(classLeetCode.MinQueenMoves(source, target));
+            //Console.WriteLine(classLeetCode.MinQueenMoves(source, target));
 
             ////(4065.) Rearrange Array by Removing Distinct Values (EASY)
             //int[] nums = [3,1,3,2,1,3];
