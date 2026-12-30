@@ -14910,18 +14910,28 @@ namespace ProblemSolving
 
             //foreach (int[] num in result1)
             //{
-            //    Console.WriteLine(string.Join(',', num));
+            //    Console.WriteLine(string.Join(',', num));0
             //}
 
             ////(2970.) Count the Number of Incremovable Subarrays I (EASY)
-            int[] nums = new int[] { 6, 5, 7, 8 };
+            //int[] nums = new int[] { 6, 5, 7, 8 };
 
-            LeetCode_2970 classLeetCode = new LeetCode_2970();
+            //LeetCode_2970 classLeetCode = new LeetCode_2970();
+            //Console.WriteLine(classLeetCode.IncremovableSubarrayCount(nums));
+
+            ////OR
+
+            //Console.WriteLine(leetCodeAll.IncremovableSubarrayCount(nums));
+
+            ////(2972.) Count the Number of Incremovable Subarrays II (HARD)
+            int[] nums = new int[] { 8, 7, 6, 6 };
+
+            LeetCode_2972 classLeetCode = new LeetCode_2972();
             Console.WriteLine(classLeetCode.IncremovableSubarrayCount(nums));
 
             //OR
 
-            Console.WriteLine(leetCodeAll.IncremovableSubarrayCount(nums));
+            Console.WriteLine(leetCodeAll.IncremovableSubarrayCountII(nums));
 
             ////(2974.) Minimum Number Game (EASY)
             //int[] nums = [5, 4, 2, 3];
