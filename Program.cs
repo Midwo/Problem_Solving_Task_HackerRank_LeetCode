@@ -14924,14 +14924,14 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.IncremovableSubarrayCount(nums));
 
             ////(2972.) Count the Number of Incremovable Subarrays II (HARD)
-            int[] nums = new int[] { 8, 7, 6, 6 };
+            //int[] nums = new int[] { 8, 7, 6, 6 };
 
-            LeetCode_2972 classLeetCode = new LeetCode_2972();
-            Console.WriteLine(classLeetCode.IncremovableSubarrayCount(nums));
+            //LeetCode_2972 classLeetCode = new LeetCode_2972();
+            //Console.WriteLine(classLeetCode.IncremovableSubarrayCount(nums));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.IncremovableSubarrayCountII(nums));
+            //Console.WriteLine(leetCodeAll.IncremovableSubarrayCountII(nums));
 
             ////(2974.) Minimum Number Game (EASY)
             //int[] nums = [5, 4, 2, 3];
@@ -17836,6 +17836,17 @@ namespace ProblemSolving
             ////OR
 
             //Console.WriteLine(leetCodeAll.CountIntersectingIntervals(intervals));
+
+            ////(4061.) Minimum Queen Moves to Reach Target (EASY)
+            int[] source = [8,1];
+            int[] target = [1,8];
+
+            LeetCode_4061 classLeetCode = new LeetCode_4061();
+            Console.WriteLine(classLeetCode.MinQueenMoves(source, target));
+
+            //OR
+
+            Console.WriteLine(classLeetCode.MinQueenMoves(source, target));
 
             ////(4065.) Rearrange Array by Removing Distinct Values (EASY)
             //int[] nums = [3,1,3,2,1,3];
