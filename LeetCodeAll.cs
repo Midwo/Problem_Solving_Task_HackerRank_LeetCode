@@ -40438,8 +40438,24 @@ namespace ProblemSolving
 
             return resultList;
         }
+        public int VowelConsonantScore(string s)
+        {
+            int countVowels = 0;
+            int countConssonants = 0;
+            //char[] vowels = ['a','e','i','o','u'];
 
+            foreach (char currChar in s)
+            {
+                if ((currChar < 'a' || currChar > 'z'))
+                    continue;
+                else if (currChar == 'a' || currChar == 'e' || currChar == 'i' || currChar == 'o' || currChar == 'u')
+                    ++countVowels;
+                else
+                    ++countConssonants;
+            }
 
+            return countConssonants == 0 ? 0 : countVowels / countConssonants;
+        }
 
 
 

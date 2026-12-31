@@ -3512,21 +3512,21 @@ namespace ProblemSolving
             //                          "111111101010101101010101010101010101010101010111111111"));
 
             ////(68.) Text Justification (HARD)
-            string[] words = ["What", "must", "be", "acknowledgment", "shall", "be"];
-            int maxWidth = 16;
+            //string[] words = ["What", "must", "be", "acknowledgment", "shall", "be"];
+            //int maxWidth = 16;
 
-            LeetCode_68 classLeetCode = new LeetCode_68();
-            foreach(var item in classLeetCode.FullJustify(words, maxWidth))
-            {
-                Console.WriteLine(item);
-            }
+            //LeetCode_68 classLeetCode = new LeetCode_68();
+            //foreach(var item in classLeetCode.FullJustify(words, maxWidth))
+            //{
+            //    Console.WriteLine(item);
+            //}
 
-            //OR
+            ////OR
 
-            foreach (var item in leetCodeAll.FullJustify(words, maxWidth))
-            {
-                Console.WriteLine(item);
-            }
+            //foreach (var item in leetCodeAll.FullJustify(words, maxWidth))
+            //{
+            //    Console.WriteLine(item);
+            //}
 
             ////(69.) Sqrt(x) (EASY)
             //Console.WriteLine(leetCodeAll.MySqrt(22));
@@ -17288,6 +17288,16 @@ namespace ProblemSolving
             ////OR
 
             //Console.WriteLine(string.Join(',', leetCodeAll.BestTower(towers, center, radius)));
+
+            ////(3813.) Vowel-Consonant Score (EASY)
+            string s = "i3";
+
+            LeetCode_3813 classLeetCode = new LeetCode_3813();
+            Console.WriteLine(classLeetCode.VowelConsonantScore(s));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.VowelConsonantScore(s));
 
             ////(3819.) Rotate Non Negative Elements (MEDIUM)
             //int[] nums = [0];
