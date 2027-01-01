@@ -9959,6 +9959,18 @@ namespace ProblemSolving
 
             //Console.WriteLine(leetCodeAll.MaxCoins(piles));
 
+            ////(1566.) Detect Pattern of Length M Repeated K or More Times (EASY)
+            int[] arr = new int[] { 2, 2 };
+            int m = 1;
+            int k = 2;
+
+            LeetCode_1566 classLeetCode = new LeetCode_1566();
+            Console.WriteLine(classLeetCode.ContainsPattern(arr, m, k));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.ContainsPattern(arr, m, k));
+
             ////(1572.) Matrix Diagonal Sum (EASY)
             //int[][] mat = [[1, 2, 3], [4, 5, 6], [7, 8, 9]];
 
@@ -17290,14 +17302,14 @@ namespace ProblemSolving
             //Console.WriteLine(string.Join(',', leetCodeAll.BestTower(towers, center, radius)));
 
             ////(3813.) Vowel-Consonant Score (EASY)
-            string s = "i3";
+            //string s = "i3";
 
-            LeetCode_3813 classLeetCode = new LeetCode_3813();
-            Console.WriteLine(classLeetCode.VowelConsonantScore(s));
+            //LeetCode_3813 classLeetCode = new LeetCode_3813();
+            //Console.WriteLine(classLeetCode.VowelConsonantScore(s));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.VowelConsonantScore(s));
+            //Console.WriteLine(leetCodeAll.VowelConsonantScore(s));
 
             ////(3819.) Rotate Non Negative Elements (MEDIUM)
             //int[] nums = [0];

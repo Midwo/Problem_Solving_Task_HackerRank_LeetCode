@@ -40456,8 +40456,38 @@ namespace ProblemSolving
 
             return countConssonants == 0 ? 0 : countVowels / countConssonants;
         }
+        public bool ContainsPattern(int[] arr, int m, int k)
+        {
+            int length = arr.Length;
 
+            for (int startIndex = 0; startIndex <= length - (m * k); startIndex++)
+            {
+                bool status = true;
+                int inCorrectIndex = 0;
 
+                for (int indexCheck = startIndex; indexCheck < startIndex + m; indexCheck++)
+                {
+                    int temp = arr[indexCheck];
+
+                    for (int i = 1; i < k; i++)
+                    {
+                        if (temp != arr[indexCheck + (m * i)])
+                        {
+                            inCorrectIndex = indexCheck;
+                            status = false;
+                            break;
+                        }
+                    }
+
+                    if (!status) break;
+                }
+
+                if (status) return true;
+                startIndex = inCorrectIndex;
+            }
+
+            return false;
+        }
 
 
 
