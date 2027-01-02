@@ -9960,16 +9960,16 @@ namespace ProblemSolving
             //Console.WriteLine(leetCodeAll.MaxCoins(piles));
 
             ////(1566.) Detect Pattern of Length M Repeated K or More Times (EASY)
-            int[] arr = new int[] { 2, 2 };
-            int m = 1;
-            int k = 2;
+            //int[] arr = new int[] { 2, 2 };
+            //int m = 1;
+            //int k = 2;
 
-            LeetCode_1566 classLeetCode = new LeetCode_1566();
-            Console.WriteLine(classLeetCode.ContainsPattern(arr, m, k));
+            //LeetCode_1566 classLeetCode = new LeetCode_1566();
+            //Console.WriteLine(classLeetCode.ContainsPattern(arr, m, k));
 
-            //OR
+            ////OR
 
-            Console.WriteLine(leetCodeAll.ContainsPattern(arr, m, k));
+            //Console.WriteLine(leetCodeAll.ContainsPattern(arr, m, k));
 
             ////(1572.) Matrix Diagonal Sum (EASY)
             //int[][] mat = [[1, 2, 3], [4, 5, 6], [7, 8, 9]];
@@ -18063,6 +18063,15 @@ namespace ProblemSolving
 
             //Console.WriteLine(leetCodeAll.MaxLevel(x, fastRate, slowRate, t));
 
+            ////(4158.) Sum of Integer Scores (EASY)
+            int[] nums = [123, 345, 777];
+
+            LeetCode_4158 classLeetCode = new LeetCode_4158();
+            Console.WriteLine(classLeetCode.ScoresSum(nums));
+
+            //OR
+
+            Console.WriteLine(leetCodeAll.ScoresSum(nums));
 
 
 
